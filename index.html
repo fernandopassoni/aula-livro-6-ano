@@ -8,7 +8,7 @@
   <meta name="description" content="Expedição Bem-Estar — Livro 6 ANO. Uma viagem por todos os 29 capítulos de Alimentação saudável, com leitura ampliada, 87 desafios, BNCC em foco, curadoria e guia do professor.">
   <title>Livro 6 ANO — Expedição Bem-Estar</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23173f35'/%3E%3Ccircle cx='32' cy='32' r='21' fill='%23f3ca62'/%3E%3Cpath d='M43 20 35 37 21 44l8-17z' fill='%23173f35'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23fffdf7'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="assets/css/aula.css?v=2.8">
+  <link rel="stylesheet" href="assets/css/aula.css?v=2.9">
 </head>
 <body data-view="student">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
@@ -19,7 +19,7 @@
 
   <header class="app-header print-hide">
     <div class="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2.5 md:px-7">
-      <button type="button" id="brandHome" class="brand flex min-w-0 items-center gap-3 rounded-xl text-left" aria-label="Expedição Bem-Estar — ir para o mapa do livro">
+      <button type="button" id="brandHome" class="brand flex min-w-0 items-center gap-3 rounded-xl text-left" aria-label="Expedição Bem-Estar — ir para a Home">
         <span class="brand-mark" aria-hidden="true">6</span>
         <span class="min-w-0">
           <span class="brand-kicker block truncate">Expedição Bem-Estar</span>
@@ -28,9 +28,9 @@
         </span>
       </button>
       <div class="flex flex-wrap items-center justify-end gap-2">
-        <button type="button" id="headerMapBtn" class="header-map-btn" aria-label="Mapa do livro" title="Mapa do livro">
+        <button type="button" id="headerMapBtn" class="header-map-btn" aria-label="Home — ir para o mapa do livro" title="Home — ir para o mapa do livro">
           <span class="header-map-icon" aria-hidden="true">←</span>
-          <span class="header-map-text" aria-hidden="true"><span>Mapa</span><span class="header-map-last">do livro</span></span>
+          <span class="header-map-text" aria-hidden="true">Home</span>
         </button>
         <div id="progressChip" class="progress-chip" aria-live="polite" aria-label="0 de 29 capítulos concluídos">
           <span id="progressText">0 de 29</span>
@@ -121,7 +121,7 @@
 
         <section id="missionView" hidden aria-labelledby="missionTitle">
           <div class="mission-topbar">
-            <button type="button" id="backToMap" class="btn btn-ghost btn-small"><span aria-hidden="true">←</span> Mapa do livro</button>
+            <button type="button" id="backToMap" class="btn btn-ghost btn-small"><span aria-hidden="true">←</span> Home</button>
             <span class="mission-progress" id="missionProgress"></span>
           </div>
 
@@ -347,7 +347,7 @@
 
         <section id="passportView" hidden aria-labelledby="passportTitle">
           <div class="mission-topbar">
-            <button type="button" id="passportBack" class="btn btn-ghost btn-small"><span aria-hidden="true">←</span> Mapa do livro</button>
+            <button type="button" id="passportBack" class="btn btn-ghost btn-small"><span aria-hidden="true">←</span> Home</button>
           </div>
           <article class="passport-card">
             <p class="eyebrow">Passaporte da expedição</p>
@@ -510,6 +510,6 @@
   <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
   <div id="srStatus" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
-  <script src="assets/js/app.js?v=2.8"></script>
+  <script src="assets/js/app.js?v=2.9"></script>
 </body>
 </html>
