@@ -13,6 +13,7 @@ Esta é a aula integrada do livro inteiro: **29 capítulos** do sumário organiz
 
 ## O que tem dentro
 
+- **Mapa do livro sempre disponível:** o botão fica no cabeçalho fixo, visível ao rolar qualquer missão.
 - **Mapa do livro:** 29 cartões clicáveis em quatro estações — Energia e corpo; Os nutrientes em cena; Escolhas, corpo e mente; Da cozinha ao rótulo.
 - **29 missões aprofundadas:** cada capítulo tem objetivos, cerca de 230 palavras de leitura em duas seções, glossário, três desafios de três alternativas, feedback explicativo, frase “Para guardar”, BNCC em foco e plano de cuidado.
 - **BNCC em foco:** quadro visível na área do aluno em cada missão, com o código, a origem curricular e o texto da habilidade/competência. Há também um panorama de BNCC no mapa do livro.
@@ -63,10 +64,10 @@ livro-6-ano/
 
 Use `npm install` e `npm run css` para recompilar o CSS Tailwind; `npm run mobile` gera o arquivo único `Aula_Livro_6_ANO_mobile.html` na pasta `aulas/6ano/`. Todo o funcionamento é offline e os arquivos não usam CDNs. Os dados das 29 missões estão no início de `assets/js/app.js`. A versão anterior usava o localStorage `...-v1`; esta versão usa a chave `...-v2` e começa com progresso novo.
 
-**Cache:** o CSS e o JavaScript são referenciados no HTML como `aula.css?v=2.7` e `app.js?v=2.7`. Ao publicar uma alteração nesses arquivos, aumente o valor de `v` para que o navegador não misture o HTML novo com o CSS/JS guardado da versão anterior.
+**Cache:** o CSS e o JavaScript são referenciados no HTML como `aula.css?v=2.8` e `app.js?v=2.8`. Ao publicar uma alteração nesses arquivos, aumente o valor de `v` para que o navegador não misture o HTML novo com o CSS/JS guardado da versão anterior.
 
 ## Publicação
 
 **Publicado no GitHub Pages:** <https://fernandopassoni.github.io/aula-livro-6-ano/> · [repositório](https://github.com/fernandopassoni/aula-livro-6-ano)
 
-Versão 2.7 — aula integrada com podcasts nos capítulos 2 a 6 — 25 de dezembro de 2026.
+Versão 2.8 — aula integrada com podcasts nos capítulos 2 a 6 e botão “Mapa do livro” no topo fixo — 25 de dezembro de 2026.

@@ -2910,6 +2910,7 @@
 
   function initEvents() {
     $('#brandHome').addEventListener('click', () => { switchView('student'); showMap(); });
+    $('#headerMapBtn').addEventListener('click', () => { switchView('student'); showMap(); });
     $('#tab-student').addEventListener('click', () => switchView('student'));
     $('#tab-teacher').addEventListener('click', () => switchView('teacher'));
     $('#mobileViewToggle').addEventListener('click', () => switchView(document.body.dataset.view === 'teacher' ? 'student' : 'teacher'));
