@@ -55,8 +55,6 @@ Use `npm install` e `npm run css` para recompilar o CSS Tailwind; `npm run mobil
 
 ## Publicação
 
-**Estado:** concluído e pronto para uso local. A publicação no GitHub Pages está pendente da autorização do responsável; ainda não há URL pública ativa.
-
-Endereço previsto, quando for publicado: https://fernandopassoni.github.io/aula-livro-6-ano/
+**Publicado no GitHub Pages:** <https://fernandopassoni.github.io/aula-livro-6-ano/> · [repositório](https://github.com/fernandopassoni/aula-livro-6-ano)
 
 Versão 2.0 — aula integrada aprofundada — 24 de dezembro de 2026.

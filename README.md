@@ -2,11 +2,11 @@
 
 **Versão 2.0 — aula aprofundada.**
 
-## Publicação
+## Publicado
 
-**Esta versão está pronta localmente. O GitHub Pages ainda não foi publicado.**
+**https://fernandopassoni.github.io/aula-livro-6-ano/**
 
-URL prevista, quando houver autorização: <https://fernandopassoni.github.io/aula-livro-6-ano/> · Repositório previsto: <https://github.com/fernandopassoni/aula-livro-6-ano>
+Repositório: <https://github.com/fernandopassoni/aula-livro-6-ano>
 
 Aula-mãe mobile-first e offline com **29 capítulos do LIVRO 6 ANO — Alimentação saudável**, em quatro estações: Energia e corpo; Os nutrientes em cena; Escolhas, corpo e mente; Da cozinha ao rótulo.
 
