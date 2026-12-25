@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 6 ANO — Aula integrada com todos os capítulos**.
-Versão 2.1, 24 de dezembro de 2026.
+Versão 2.2, 24 de dezembro de 2026.
 
 ### Livro-base
 
@@ -43,3 +43,13 @@ As quatro versões provisórias de aulas novas do Capítulo 1 e 2 não foram inc
 ## BNCC
 
 Os códigos e descrições de habilidades e competências foram transcritos ou resumidos da *Base Nacional Comum Curricular* (BRASIL. MEC, 2018). O estudante vê o quadro “BNCC em foco” em cada missão. A BNCC não traz habilidade específica de alimentação para o 6º ano em Ciências; por isso, a proposta retoma e amplia EF05CI06, EF05CI07 e EF05CI08, avançando com EF06CI05, EF06CI06 e EF06CI07. O detalhamento está no guia do professor.
+
+
+### Podcast do capítulo 2
+
+- **Arquivo:** `assets/audio/equilibrio-no-prato-sem-culpa.mp4`.
+- **Título exibido:** “Equilíbrio no prato, sem culpa”.
+- **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 33 s; em português.
+- **Origem:** arquivo `Equilíbrio_no_prato,_sem_culpa.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 2 (capítulo “Alimentar-se de forma equilibrada”), na Estação 1 — Energia e corpo, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-equilibrio.webp` é um quadro do próprio MP4.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação e nomes próprios.

@@ -20,7 +20,7 @@ Esta é a aula integrada do livro inteiro: **29 capítulos** do sumário organiz
 - **Progresso local:** 3 acertos por capítulo; sem ranking, sem notas. O botão de reiniciar apaga apenas este percurso.
 - **Plano de cuidado:** até 2 ações possíveis por capítulo, opcionais e mutáveis, sem caráter de dieta ou prescrição.
 - **Guia do professor:** proposta de 8 encontros, critérios de curadoria para temas sensíveis, adaptações de acessibilidade, gabarito comentado dos 87 desafios e fontes.
-- **Podcast de abertura:** “A corda verde da boa saúde” (Audio Overview, 3 min 19 s), com player, transcrição e nota de curadoria, integrado ao capítulo 1. Os demais capítulos ainda não têm podcast.
+- **Podcasts:** dois episódios em vídeo, com player, transcrição e nota de curadoria: “A corda verde da boa saúde” (capítulo 1 — abertura, 3 min 19 s) e “Equilíbrio no prato, sem culpa” (capítulo 2, Estação 1 — Energia e corpo, 5 min 33 s). Os demais capítulos ainda não têm podcast.
 - **Capa do livro** e identidade visual desta coleção, com fontes locais.
 
 ## Curadoria
@@ -46,17 +46,19 @@ livro-6-ano/
     ├── js/app.js                 # dados, mapa, missões e progresso
     ├── img/capa-livro-6-ano.webp
     ├── img/podcast/capa-podcast.webp
-    └── audio/a-corda-verde-da-boa-saude.mp4
+    ├── img/podcast/capa-equilibrio.webp
+    ├── audio/a-corda-verde-da-boa-saude.mp4
+    └── audio/equilibrio-no-prato-sem-culpa.mp4
 ```
 
 ## Editar e regenerar
 
 Use `npm install` e `npm run css` para recompilar o CSS Tailwind; `npm run mobile` gera o arquivo único `Aula_Livro_6_ANO_mobile.html` na pasta `aulas/6ano/`. Todo o funcionamento é offline e os arquivos não usam CDNs. Os dados das 29 missões estão no início de `assets/js/app.js`. A versão anterior usava o localStorage `...-v1`; esta versão usa a chave `...-v2` e começa com progresso novo.
 
-**Cache:** o CSS e o JavaScript são referenciados no HTML como `aula.css?v=2.1` e `app.js?v=2.1`. Ao publicar uma alteração nesses arquivos, aumente o valor de `v` para que o navegador não misture o HTML novo com o CSS/JS guardado da versão anterior.
+**Cache:** o CSS e o JavaScript são referenciados no HTML como `aula.css?v=2.2` e `app.js?v=2.2`. Ao publicar uma alteração nesses arquivos, aumente o valor de `v` para que o navegador não misture o HTML novo com o CSS/JS guardado da versão anterior.
 
 ## Publicação
 
 **Publicado no GitHub Pages:** <https://fernandopassoni.github.io/aula-livro-6-ano/> · [repositório](https://github.com/fernandopassoni/aula-livro-6-ano)
 
-Versão 2.1 — aula integrada aprofundada, com correções de responsividade e cache — 24 de dezembro de 2026.
+Versão 2.2 — aula integrada com podcast no capítulo 2 — 24 de dezembro de 2026.

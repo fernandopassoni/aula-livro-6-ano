@@ -21,18 +21,20 @@ if (!link.test(html)) throw new Error('Folha de estilo não encontrada no HTML.'
 html = html.replace(link, `<style>\n${css}\n</style>`);
 
 // 2) Capa e pôster do podcast.
-for (const rel of ['img/capa-livro-6-ano.webp', 'img/podcast/capa-podcast.webp']) {
+for (const rel of ['img/capa-livro-6-ano.webp', 'img/podcast/capa-podcast.webp', 'img/podcast/capa-equilibrio.webp']) {
   const uri = dataUri(path.join(root, 'assets', rel), 'image/webp');
   if (!html.includes(`assets/${rel}`)) throw new Error('Imagem não encontrada no HTML: ' + rel);
   html = html.split(`assets/${rel}`).join(uri);
 }
 
-// 3) Podcast de abertura.
-const audioFile = 'assets/audio/a-corda-verde-da-boa-saude.mp4';
-if (!html.includes(audioFile)) throw new Error('Áudio do podcast não encontrado no HTML.');
-html = html.replace(/<a href="assets\/audio\/[^"]+">Baixe o arquivo MP4<\/a>/, '<span>Use a versão em pasta para baixar o arquivo MP4.</span>');
-html = html.split(audioFile).join(dataUri(path.join(root, audioFile), 'video/mp4'));
-if (html.split('data:video/mp4;base64,').length !== 2) throw new Error('O MP4 deveria aparecer uma única vez.');
+// 3) Podcasts (os dois episódios em vídeo).
+const audioFiles = ['assets/audio/a-corda-verde-da-boa-saude.mp4', 'assets/audio/equilibrio-no-prato-sem-culpa.mp4'];
+html = html.replace(/<a href="assets\/audio\/[^"]+">Baixe o arquivo MP4<\/a>/g, '<span>Use a versão em pasta para baixar o arquivo MP4.</span>');
+for (const audioFile of audioFiles) {
+  if (!html.includes(audioFile)) throw new Error('Áudio do podcast não encontrado no HTML: ' + audioFile);
+  html = html.split(audioFile).join(dataUri(path.join(root, audioFile), 'video/mp4'));
+}
+if (html.split('data:video/mp4;base64,').length !== audioFiles.length + 1) throw new Error('Cada MP4 deveria aparecer uma única vez.');
 
 // 4) Aplicação JS.
 let scripts = 0;

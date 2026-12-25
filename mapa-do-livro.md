@@ -68,6 +68,8 @@ Também não existe alimento milagroso. Uma fruta boa não apaga o efeito de uma
 
 ### 2. Alimentar-se de forma equilibrada
 
+**Podcast:** “Equilíbrio no prato, sem culpa” (5 min 33 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 10–11  
 **Objetivos de aprendizagem:**
 

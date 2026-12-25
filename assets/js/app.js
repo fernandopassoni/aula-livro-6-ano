@@ -2802,8 +2802,7 @@
   }
 
   function pausePodcast() {
-    const v = $('#podcastPlayer');
-    if (v) { try { v.pause(); } catch (_) {} }
+    $$('.podcast-video').forEach((v) => { try { v.pause(); } catch (_) {} });
   }
 
   function openMission(id, opts) {
@@ -2818,6 +2817,7 @@
     $('#missionMeta').textContent = `Capítulo ${m.id} • p. ${m.pages} • leitura ampliada e 3 desafios`;
     renderReading(m); renderQuiz(m); renderPlan(m);
     $('#missionGlossaryDetails').open = false;
+    $$('.transcript-details').forEach((d) => { d.open = false; });
     $('#missionFeedback').textContent = '';
     $('#missionFeedback').className = 'quiz-feedback';
     const done = isDone(m.id); const solved = correctCount(m.id);
@@ -2826,7 +2826,8 @@
     $('#missionTakeaway').hidden = !done;
     $('#missionTakeawayText').textContent = done ? m.takeaway : '';
     $('#openingPodcast').hidden = m.id !== 1;
-    if (m.id !== 1) pausePodcast();
+    $('#equilibrioPodcast').hidden = m.id !== 2;
+    pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
     document.title = `Capítulo ${m.id} — ${m.title} • Livro 6 ANO`;
