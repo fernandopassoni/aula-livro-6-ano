@@ -192,6 +192,8 @@ Nem todo componente é absorvido do mesmo jeito: as fibras, por exemplo, não s�
 
 ### 4. A energia da vida
 
+**Podcast:** “Do ar e do alimento à energia” (5 min 34 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 14–15  
 **Objetivos de aprendizagem:**
 
