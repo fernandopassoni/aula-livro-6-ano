@@ -444,6 +444,8 @@ Carboidratos, proteínas, gorduras, vitaminas e minerais: origens, funções e c
 
 ### 8. Carboidratos
 
+**Podcast:** “Carboidratos” (6 min 16 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 22–27  
 **Objetivos de aprendizagem:**
 

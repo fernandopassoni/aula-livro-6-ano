@@ -1,6 +1,6 @@
 # Livro 6 ANO — Expedição Bem-Estar
 
-**Versão 2.11 — aula aprofundada, com podcasts nos capítulos 2 a 7, botão “Home” e correção da sobreposição no título.**
+**Versão 2.12 — aula aprofundada, com podcasts nos capítulos 2 a 8, botão “Home” e título corrigido.**
 
 ## Publicado
 
@@ -17,7 +17,7 @@ Aula-mãe mobile-first e offline com **29 capítulos do LIVRO 6 ANO — Alimenta
 - progresso local, sem notas, ranking ou cadastro;
 - passaporte do livro, com opção de imprimir/salvar PDF;
 - guia do professor com plano de 8 encontros, curadoria de temas sensíveis, acessibilidade e gabarito comentado dos 87 desafios;
-- sete podcasts em vídeo, com transcrição e nota de curadoria: “A corda verde da boa saúde” (capítulo 1, 3 min 19 s), “Equilíbrio no prato, sem culpa” (capítulo 2 da Estação 1 — Energia e corpo, 5 min 33 s), “Do pão ao sangue — A viagem da digestão” (capítulo 3 da Estação 1, 5 min 53 s), “Do ar e do alimento à energia” (capítulo 4 da Estação 1, 5 min 34 s) e “O que a taxa metabólica basal mede” (capítulo 5 da Estação 1, 5 min 53 s) e “Do que nosso corpo precisa?” (capítulo 6 da Estação 1, 5 min 27 s) e “Índice glicêmico” (capítulo 7 da Estação 1, 5 min 46 s).
+- oito podcasts em vídeo, com transcrição e nota de curadoria: “A corda verde da boa saúde” (capítulo 1, 3 min 19 s), “Equilíbrio no prato, sem culpa” (capítulo 2 da Estação 1 — Energia e corpo, 5 min 33 s), “Do pão ao sangue — A viagem da digestão” (capítulo 3 da Estação 1, 5 min 53 s), “Do ar e do alimento à energia” (capítulo 4 da Estação 1, 5 min 34 s) e “O que a taxa metabólica basal mede” (capítulo 5 da Estação 1, 5 min 53 s) e “Do que nosso corpo precisa?” (capítulo 6 da Estação 1, 5 min 27 s) e “Índice glicêmico” (capítulo 7 da Estação 1, 5 min 46 s) e “Carboidratos” (capítulo 8, primeiro da Estação 2 — Os nutrientes em cena, 6 min 16 s).
 
 A página foi testada em celular e computador, sem rede. Usa caminhos relativos, portanto funciona também em subpasta do GitHub Pages.
 

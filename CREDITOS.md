@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 6 ANO — Aula integrada com todos os capítulos**.
-Versão 2.11, 25 de dezembro de 2026.
+Versão 2.12, 25 de dezembro de 2026.
 
 ### Livro-base
 
@@ -99,4 +99,13 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 46 s; em português.
 - **Origem:** arquivo `Aula07-Indice glicemico.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
 - **Uso:** integrado à missão 7 (capítulo “Índice glicêmico”), na Estação 1 — Energia e corpo, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-indice-glicemico.webp` é um quadro do próprio MP4.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
+### Podcast do capítulo 8
+
+- **Arquivo:** `assets/audio/carboidratos.mp4`.
+- **Título exibido:** “Carboidratos”.
+- **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 6 min 16 s; em português.
+- **Origem:** arquivo `Estação 2 - aula 01.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 8 (capítulo “Carboidratos”), primeiro capítulo da Estação 2 — Os nutrientes em cena, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-carboidratos.webp` é um quadro do próprio MP4.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
