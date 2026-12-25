@@ -756,6 +756,8 @@ Cansar-se, ter quedas de cabelo ou dores nas articulações pode ter várias cau
 
 ### 13. Minerais
 
+**Podcast:** “Minerais” (5 min 26 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 52–57  
 **Objetivos de aprendizagem:**
 
