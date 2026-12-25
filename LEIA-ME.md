@@ -2,7 +2,7 @@
 
 **Aula-mãe mobile-first e offline com todos os capítulos do Livro 6 ANO — Alimentação saudável.**
 
-Esta é a aula integrada do livro inteiro: **29 capítulos** do sumário organizados em **4 estações**, com uma missão curta por capítulo, progresso local, passaporte do percurso e um guia do professor. O material foi criado a partir de `LIVRO 6 ANO.pdf`; as quatro versões provisórias de aulas anteriores não foram usadas.
+Esta é a aula integrada do livro inteiro: **29 capítulos** do sumário organizados em **4 estações**. A versão 2.0 aprofunda cada capítulo com objetivos, leitura ampliada em duas seções, glossário, **três desafios** (87 no total), um plano de cuidado e **BNCC em foco para o estudante**. O material foi criado a partir de `LIVRO 6 ANO.pdf`, tomando como referência de profundidade as quatro aulas anteriores; elas não foram copiadas nem incorporadas.
 
 ## Como abrir
 
@@ -14,10 +14,12 @@ Esta é a aula integrada do livro inteiro: **29 capítulos** do sumário organiz
 ## O que tem dentro
 
 - **Mapa do livro:** 29 cartões clicáveis em quatro estações — Energia e corpo; Os nutrientes em cena; Escolhas, corpo e mente; Da cozinha ao rótulo.
-- **29 missões:** cada capítulo tem uma ideia-chave, um desafio de três alternativas, feedback explicativo e uma frase “Para guardar”.
-- **Progresso local:** quantos capítulos já foram concluídos (sem ranking, sem notas). O botão de reiniciar apaga apenas este percurso.
+- **29 missões aprofundadas:** cada capítulo tem objetivos, cerca de 230 palavras de leitura em duas seções, glossário, três desafios de três alternativas, feedback explicativo, frase “Para guardar”, BNCC em foco e plano de cuidado.
+- **BNCC em foco:** quadro visível na área do aluno em cada missão, com o código, a origem curricular e o texto da habilidade/competência. Há também um panorama de BNCC no mapa do livro.
 - **Passaporte:** lista dos capítulos visitados e uma versão para imprimir ou salvar em PDF.
-- **Guia do professor:** proposta de 7 encontros, critérios de curadoria para temas sensíveis, adaptações de acessibilidade, respostas comentadas e fontes.
+- **Progresso local:** 3 acertos por capítulo; sem ranking, sem notas. O botão de reiniciar apaga apenas este percurso.
+- **Plano de cuidado:** até 2 ações possíveis por capítulo, opcionais e mutáveis, sem caráter de dieta ou prescrição.
+- **Guia do professor:** proposta de 8 encontros, critérios de curadoria para temas sensíveis, adaptações de acessibilidade, gabarito comentado dos 87 desafios e fontes.
 - **Podcast de abertura:** “A corda verde da boa saúde” (Audio Overview, 3 min 19 s), com player, transcrição e nota de curadoria, integrado ao capítulo 1. Os demais capítulos ainda não têm podcast.
 - **Capa do livro** e identidade visual desta coleção, com fontes locais.
 
@@ -49,10 +51,12 @@ livro-6-ano/
 
 ## Editar e regenerar
 
-Use `npm install` e `npm run css` para recompilar o CSS Tailwind; `npm run mobile` gera o arquivo único `Aula_Livro_6_ANO_mobile.html` na pasta `aulas/6ano/`. Todo o funcionamento é offline e os arquivos não usam CDNs. Os dados das 29 missões estão no início de `assets/js/app.js`.
+Use `npm install` e `npm run css` para recompilar o CSS Tailwind; `npm run mobile` gera o arquivo único `Aula_Livro_6_ANO_mobile.html` na pasta `aulas/6ano/`. Todo o funcionamento é offline e os arquivos não usam CDNs. Os dados das 29 missões estão no início de `assets/js/app.js`. A versão anterior usava o localStorage `...-v1`; esta versão usa a chave `...-v2` e começa com progresso novo.
 
 ## Publicação
 
-Endereço previsto para a publicação: https://fernandopassoni.github.io/aula-livro-6-ano/
+**Estado:** concluído e pronto para uso local. A publicação no GitHub Pages está pendente da autorização do responsável; ainda não há URL pública ativa.
 
-Versão 1.0 — aula integrada do livro — 24 de dezembro de 2026.
+Endereço previsto, quando for publicado: https://fernandopassoni.github.io/aula-livro-6-ano/
+
+Versão 2.0 — aula integrada aprofundada — 24 de dezembro de 2026.

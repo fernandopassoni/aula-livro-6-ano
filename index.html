@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f8f2e6">
-  <meta name="description" content="Expedição Bem-Estar — Livro 6 ANO. Uma viagem por todos os 29 capítulos de Alimentação saudável, com missões, desafios, curadoria e guia do professor.">
+  <meta name="description" content="Expedição Bem-Estar — Livro 6 ANO. Uma viagem por todos os 29 capítulos de Alimentação saudável, com leitura ampliada, 87 desafios, BNCC em foco, curadoria e guia do professor.">
   <title>Livro 6 ANO — Expedição Bem-Estar</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23173f35'/%3E%3Ccircle cx='32' cy='32' r='21' fill='%23f3ca62'/%3E%3Cpath d='M43 20 35 37 21 44l8-17z' fill='%23173f35'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23fffdf7'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/css/aula.css">
@@ -27,7 +27,7 @@
         </span>
       </button>
       <div class="flex flex-wrap items-center justify-end gap-2">
-        <div id="progressChip" class="progress-chip" aria-live="polite" aria-label="0 de 29 missões concluídas">
+        <div id="progressChip" class="progress-chip" aria-live="polite" aria-label="0 de 29 capítulos concluídos">
           <span id="progressText">0 de 29</span>
         </div>
         <div class="view-tabs" role="tablist" aria-label="Escolher visão do livro">
@@ -57,7 +57,7 @@
             <div class="book-hero-copy">
               <p class="eyebrow">Livro 6 ANO <span aria-hidden="true">•</span> Projeto Escola Saudável</p>
               <h1 id="mapTitle" tabindex="-1">Uma expedição por <span class="book-mark">todo o livro</span></h1>
-              <p class="book-hero-lead">29 capítulos, quatro estações e uma pergunta que atravessa tudo: como a comida, o corpo e as nossas escolhas participam da saúde?</p>
+              <p class="book-hero-lead">29 capítulos, quatro estações, leitura ampliada e 87 desafios. Uma expedição para entender como comida, corpo, escolhas e contexto se conectam.</p>
               <div class="book-hero-actions">
                 <button class="btn btn-primary" id="startBtn" type="button">Começar pelo capítulo 1</button>
                 <button class="btn btn-secondary" id="passportBtn" type="button">Meu passaporte</button>
@@ -65,6 +65,7 @@
               <ul class="hero-facts" aria-label="Resumo da expedição">
                 <li><strong>29</strong> capítulos</li>
                 <li><strong>4</strong> estações</li>
+                <li><strong>87</strong> desafios</li>
                 <li><strong>Sem</strong> ranking</li>
               </ul>
             </div>
@@ -77,10 +78,25 @@
           <section class="how-it-works" aria-labelledby="howItWorks">
             <h2 id="howItWorks">Como funciona</h2>
             <div class="how-grid">
-              <article class="how-card"><span class="how-num" aria-hidden="true">1</span><h3>Investigue</h3><p>Leia a ideia-chave de cada capítulo. São textos curtos para dar um mapa do assunto.</p></article>
-              <article class="how-card"><span class="how-num" aria-hidden="true">2</span><h3>Desafie-se</h3><p>Escolha a alternativa que combina melhor com o que você leu. Pode tentar de novo sem pressa.</p></article>
-              <article class="how-card"><span class="how-num" aria-hidden="true">3</span><h3>Guarde uma ideia</h3><p>Cada missão termina com uma frase para levar. O seu progresso fica salvo neste dispositivo.</p></article>
+              <article class="how-card"><span class="how-num" aria-hidden="true">1</span><h3>Leia e investigue</h3><p>Cada capítulo traz objetivos, leitura ampliada, glossário e um quadro BNCC em foco.</p></article>
+              <article class="how-card"><span class="how-num" aria-hidden="true">2</span><h3>Enfrente 3 desafios</h3><p>Responda com calma. O feedback explica cada resposta e você pode tentar outra vez.</p></article>
+              <article class="how-card"><span class="how-num" aria-hidden="true">3</span><h3>Planeje um cuidado</h3><p>Marque até 2 possibilidades. O progresso fica salvo neste dispositivo, sem notas.</p></article>
             </div>
+          </section>
+
+          <section class="bncc-overview" aria-labelledby="bnccOverviewTitle">
+            <div class="bncc-overview-copy">
+              <p class="eyebrow">BNCC em foco</p>
+              <h2 id="bnccOverviewTitle">O currículo também fala com você</h2>
+              <p><strong>BNCC</strong> é a Base Nacional Comum Curricular, referência para o que se aprende na escola. Esta expedição mobiliza competências gerais e habilidades de Ciências, Língua Portuguesa e Matemática. Cada missão mostra, em <strong>“BNCC em foco”</strong>, os códigos e o que eles significam.</p>
+              <p class="bncc-overview-note">A proposta retoma e amplia algumas aprendizagens, sem transformar a BNCC em uma lista decorada.</p>
+            </div>
+            <ul class="bncc-overview-list" aria-label="Exemplos de códigos BNCC mobilizados na expedição">
+              <li><strong>Competências gerais</strong> 2, 5, 7, 8 e 10</li>
+              <li><strong>Ciências</strong> EF05CI06, EF05CI07, EF05CI08, EF06CI05, EF06CI06, EF06CI07</li>
+              <li><strong>Língua Portuguesa</strong> EF69LP32 e EF69LP33</li>
+              <li><strong>Matemática</strong> EF06MA03 e EF06MA13</li>
+            </ul>
           </section>
 
           <section class="book-map" aria-labelledby="bookMapTitle">
@@ -110,21 +126,48 @@
             <h1 id="missionTitle" tabindex="-1"></h1>
             <p class="mission-meta" id="missionMeta"></p>
 
-            <section class="mission-block" aria-labelledby="ideaHeading">
-              <h2 id="ideaHeading">Ideia-chave</h2>
-              <p class="mission-idea" id="missionIdea"></p>
+            <section class="mission-block objectives-block" aria-labelledby="objectivesHeading">
+              <p class="eyebrow">Sua bússola</p>
+              <h2 id="objectivesHeading">Nesta missão, você vai…</h2>
+              <ul id="missionObjectives" class="objectives-list"></ul>
+            </section>
+
+            <section class="mission-block reading-block" aria-labelledby="readingHeading">
+              <p class="eyebrow">Leitura ampliada <span aria-hidden="true">•</span> p. <span id="missionReadingPages"></span></p>
+              <h2 id="readingHeading">Investigue com calma</h2>
+              <div id="missionReading" class="reading-sections"></div>
+              <details id="missionGlossaryDetails" class="glossary-details">
+                <summary>Palavras-chave da missão</summary>
+                <dl id="missionGlossary" class="glossary-list"></dl>
+              </details>
+            </section>
+
+            <section class="mission-block bncc-block" aria-labelledby="bnccHeading">
+              <p class="eyebrow">BNCC <span aria-hidden="true">•</span> Base Nacional Comum Curricular</p>
+              <h2 id="bnccHeading">O que você mobiliza aqui</h2>
+              <p class="bncc-intro">Estas são aprendizagens da BNCC que esta missão ajuda a praticar. A proposta retoma e amplia conhecimentos, sem transformar a aprendizagem em uma lista de conteúdos decorados.</p>
+              <ul id="missionBncc" class="bncc-list"></ul>
             </section>
 
             <section class="mission-block quiz-block" aria-labelledby="quizHeading">
+              <p class="eyebrow">Mostre o que entendeu <span aria-hidden="true">•</span> 3 desafios</p>
               <h2 id="quizHeading">Desafio</h2>
-              <p id="missionQuestion"></p>
-              <div id="missionChoices" class="quiz-choices" role="group" aria-labelledby="missionQuestion"></div>
+              <p class="quiz-instruction">Responda a uma pergunta por vez. Se errar, releia a leitura ampliada e tente novamente: o objetivo não é acertar de primeira.</p>
+              <div id="missionQuiz" class="quiz-list"></div>
               <p id="missionFeedback" class="quiz-feedback" role="status" aria-live="polite" tabindex="-1"></p>
             </section>
 
             <section id="missionTakeaway" class="mission-block mission-takeaway" aria-labelledby="takeawayHeading" hidden>
               <h2 id="takeawayHeading">Para guardar</h2>
               <p id="missionTakeawayText"></p>
+            </section>
+
+            <section id="missionPlan" class="mission-block mission-plan" aria-labelledby="planHeading">
+              <p class="eyebrow">Da ideia para a vida</p>
+              <h2 id="planHeading">Meu plano de cuidado</h2>
+              <p class="plan-intro">Escolha até <strong>2</strong> cuidados possíveis para esta semana. Não é uma dieta, não vale nota e você pode trocar depois. Se nada fizer sentido para a sua vida, deixe em branco.</p>
+              <div id="missionPlanOptions" class="plan-options"></div>
+              <p id="missionPlanSummary" class="plan-summary" role="status" aria-live="polite"></p>
             </section>
 
             <section id="openingPodcast" class="podcast-box" aria-labelledby="podcastTitle" hidden>
@@ -182,7 +225,7 @@
         <header class="teacher-hero">
           <p class="eyebrow">Guia do professor(a) <span aria-hidden="true">•</span> livro inteiro</p>
           <h1 id="teacherTitle" tabindex="-1">Uma expedição pelo <span class="book-mark">Livro 6 ANO</span></h1>
-          <p class="teacher-lead">29 capítulos, 4 estações e uma sequência de missões curtas para atravessar o livro sem transformar cada página em prova. Cada missão trabalha uma ideia-chave, um desafio de compreensão e uma frase para guardar.</p>
+          <p class="teacher-lead">29 capítulos, 4 estações e uma sequência de missões para atravessar o livro sem transformar cada página em prova. Cada missão trabalha objetivos, leitura ampliada com glossário, três desafios, BNCC em foco e um plano de cuidado possível.</p>
           <div class="teacher-tags">
             <span class="tag">29 capítulos</span><span class="tag sun">4 estações</span><span class="tag coral">1 passaporte</span><span class="tag sky">Sem ranking</span>
           </div>
@@ -196,28 +239,30 @@
               <h3 class="teacher-card-title">O que o estudante faz</h3>
               <ul class="teacher-list">
                 <li>Escolhe capítulos pelo <strong>mapa</strong> ou segue a ordem sugerida.</li>
-                <li>Lê a <strong>ideia-chave</strong>, responde ao <strong>desafio</strong> e pode tentar de novo.</li>
-                <li>Registra a <strong>frase para guardar</strong> e acompanha o próprio progresso.</li>
+                <li>Lê a <strong>leitura ampliada</strong>, consulta o glossário e o quadro <strong>BNCC em foco</strong>.</li>
+                <li>Responde a <strong>três desafios</strong> por capítulo, com feedback e nova tentativa.</li>
+                <li>Registra a <strong>frase para guardar</strong>, escolhe até dois cuidados possíveis e acompanha o próprio progresso.</li>
                 <li>Ao final, consulta o <strong>passaporte</strong>: os capítulos visitados e suas ideias.</li>
               </ul>
             </article>
             <article class="teacher-card">
               <h3 class="teacher-card-title">Como o mapa funciona</h3>
               <p>O livro foi organizado em quatro estações temáticas. O estudante não precisa percorrer todos os capítulos em um único dia e pode pular diretamente para um assunto. O progresso fica salvo apenas no <code>localStorage</code> do navegador usado: não é nota, ranking ou diagnóstico.</p>
-              <p class="mt-2"><strong>29 missões curtas podem virar:</strong> aquecimento de aula, tarefa de casa, centro de rotação ou percurso individual. A sugestão abaixo é um ponto de partida, não uma prescrição.</p>
+              <p class="mt-2"><strong>29 missões com leitura e prática podem virar:</strong> uma ou duas aulas por capítulo, tarefa de casa, centro de rotação ou percurso individual. Cada missão leva cerca de 15 a 25 minutos. A sugestão abaixo é um ponto de partida, não uma prescrição.</p>
             </article>
           </div>
           <div class="callout sky mt-4"><strong>Não é uma prova.</strong> As missões são formativas: o erro é uma pista. Evite atribuir pontos ou comparar o número de capítulos concluídos entre estudantes. O passaporte é um registro pessoal de percurso.</div>
           <details class="teacher-details mt-4">
-            <summary>Plano sugerido em 7 encontros</summary>
+            <summary>Plano sugerido em 8 encontros (ou mais, conforme o ritmo da turma)</summary>
             <ol class="lesson-plan">
-              <li><strong>Encontro 1 — O mapa e o capítulo 1:</strong> acolher o grupo, explorar o livro impresso e começar pelo capítulo 1 e pelo podcast de abertura.</li>
-              <li><strong>Encontros 2 — Energia:</strong> capítulos 1–4. Pergunta: “Como a comida se torna energia e como o corpo aproveita esses nutrientes?”</li>
+              <li><strong>Encontro 1 — O mapa e os primeiros capítulos:</strong> acolher o grupo, explorar o livro impresso e começar pelos capítulos 1–2 e pelo podcast de abertura.</li>
+              <li><strong>Encontro 2 — Do alimento à energia:</strong> capítulos 3–4. Pergunta: “Como a comida se torna energia e como o corpo aproveita esses nutrientes?”</li>
               <li><strong>Encontro 3 — Corpo e medida:</strong> capítulos 5–7. TMB, necessidades do corpo e índice glicêmico. Evitar cálculos individuais e comparações de corpo.</li>
-              <li><strong>Encontro 4 — Macronutrientes:</strong> capítulos 8–11. Carboidratos, proteínas, vegetarianismo e gorduras.</li>
-              <li><strong>Encontro 5 — Micronutrientes:</strong> capítulos 12–13. Vitaminas e minerais, sem promessas de suplementos.</li>
-              <li><strong>Encontro 6 — Escolhas, corpo e mente:</strong> capítulos 14–23, selecionando pelo tempo disponível. Reforçar leitura crítica e acolhimento.</li>
-              <li><strong>Encontro 7 — Da cozinha ao rótulo:</strong> capítulos 24–29. Fechar com o passaporte e um plano de cuidado possível.</li>
+              <li><strong>Encontro 4 — Macronutrientes:</strong> capítulos 8–10. Carboidratos, proteínas e vegetarianismo.</li>
+              <li><strong>Encontro 5 — Gorduras, vitaminas e minerais:</strong> capítulos 11–13. Sem promessas de suplementos.</li>
+              <li><strong>Encontro 6 — Escolhas, corpo e suportes:</strong> capítulos 14–18. Dietas, escolhas possíveis, reeducação, obesidade e suplementos.</li>
+              <li><strong>Encontro 7 — Mente, comida e contexto:</strong> capítulos 19–23. Relação com a comida, ultraprocessados, compulsão, cérebro e hidratação.</li>
+              <li><strong>Encontro 8 — Da cozinha ao rótulo:</strong> capítulos 24–29. Refeição, culinária, preparo, feira, compras e rótulos. Fechar com o passaporte e um plano de cuidado possível.</li>
             </ol>
           </details>
         </section>
@@ -269,7 +314,7 @@
             <article class="teacher-card bg-sky-soft">
               <h3 class="teacher-card-title">Adaptações didáticas</h3>
               <ul class="teacher-list">
-                <li><strong>Leitura em duplas:</strong> uma pessoa lê a ideia-chave, a outra explica antes de responder.</li>
+                <li><strong>Leitura em duplas:</strong> uma pessoa lê um trecho da leitura ampliada, a outra explica antes de responder.</li>
                 <li><strong>Sem leitura autônoma:</strong> leia em voz alta; as ideias-chave são curtas.</li>
                 <li><strong>Baixa visão:</strong> aumente o zoom do navegador (Ctrl/Cmd +) e projete a tela.</li>
                 <li><strong>Altas habilidades:</strong> peça uma fonte confiável, uma contraposição ou uma pergunta que ficou em aberto.</li>
@@ -281,8 +326,8 @@
 
         <section class="teacher-section" aria-labelledby="keyTitle">
           <p class="eyebrow">04 <span aria-hidden="true">•</span> Desafios</p>
-          <h2 id="keyTitle" class="teacher-heading">Respostas comentadas</h2>
-          <p class="teacher-note">Cada capítulo tem uma questão de três alternativas. As respostas estão no formato “capítulo — alternativa — por quê”. Use para orientar a conversa; mais importante que acertar é explicar o raciocínio.</p>
+          <h2 id="keyTitle" class="teacher-heading">Gabarito comentado</h2>
+          <p class="teacher-note">Cada capítulo tem <strong>três desafios</strong> de três alternativas, um deles de aplicação. O gabarito traz a pergunta, a alternativa correta e o feedback. Use para orientar a conversa; mais importante que acertar é explicar o raciocínio.</p>
           <div id="answerKey" class="answer-key"></div>
         </section>
 
@@ -292,7 +337,7 @@
           <div class="teacher-card">
             <ul class="teacher-list">
               <li><strong>Livro-base:</strong> FRIÇO, Thanguy; CORRÊA, Fabrício. <em>Tecnologia humana e projeto de vida: 6º ano — alimentação saudável</em>. Vila Velha: Editora Saúde Brasil, 2021. 75 páginas no PDF fornecido.</li>
-              <li><strong>Currículo:</strong> BRASIL. Ministério da Educação. <em>Base Nacional Comum Curricular</em>. Brasília: MEC, 2018. A proposta dialoga com as competências gerais 2, 5, 7, 8 e 10 e com as áreas de Ciências da Natureza, Língua Portuguesa e Matemática; não propõe códigos específicos de habilidades para cada capítulo.</li>
+              <li><strong>Currículo:</strong> BRASIL. Ministério da Educação. <em>Base Nacional Comum Curricular</em>. Brasília: MEC, 2018. A proposta dialoga com as competências gerais 2, 5, 7, 8 e 10 e com habilidades de Ciências da Natureza, Língua Portuguesa e Matemática. Cada missão mostra ao estudante o quadro “BNCC em foco”; o detalhamento pedagógico está neste guia.</li>
               <li><strong>Curadoria de alimentação:</strong> BRASIL. Ministério da Saúde. <em>Guia Alimentar para a População Brasileira</em>. 2. ed. Brasília, 2014.</li>
               <li><strong>Podcast:</strong> <em>A corda verde da boa saúde</em>, Audio Overview fornecido pelo responsável pela aula; o quadro de abertura indica “Audio Overview” e “Gemini Notebook”. Transcrição automática revisada.</li>
               <li><strong>Capa do livro:</strong> reproduzida do PDF fornecido para a aula, com recorte das marcas de impressão. Os direitos autorais são dos autores e da Editora Saúde Brasil; o uso pedagógico deve observar a autorização aplicável.</li>

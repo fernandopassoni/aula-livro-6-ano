@@ -1,5 +1,7 @@
 # Livro 6 ANO — Expedição Bem-Estar
 
+**Versão 2.0 — aula aprofundada.**
+
 ## Publicação
 
 **Esta versão está pronta localmente. O GitHub Pages ainda não foi publicado.**
@@ -10,11 +12,11 @@ Aula-mãe mobile-first e offline com **29 capítulos do LIVRO 6 ANO — Alimenta
 
 ## O que o site contém
 
-- mapa clicável com todos os 29 capítulos;
-- uma missão curta por capítulo: ideia-chave, desafio de três alternativas, feedback e frase para guardar;
+- mapa clicável com todos os 29 capítulos e 87 desafios;
+- uma missão aprofundada por capítulo: objetivos, leitura ampliada em duas seções, glossário, **três desafios** (87 no total), feedback, BNCC em foco e plano de cuidado;
 - progresso local, sem notas, ranking ou cadastro;
 - passaporte do livro, com opção de imprimir/salvar PDF;
-- guia do professor com plano de 7 encontros, curadoria de temas sensíveis, acessibilidade e respostas comentadas;
+- guia do professor com plano de 8 encontros, curadoria de temas sensíveis, acessibilidade e gabarito comentado dos 87 desafios;
 - podcast de abertura “A corda verde da boa saúde” (3 min 19 s), com transcrição e nota de curadoria.
 
 A página foi testada em celular e computador, sem rede. Usa caminhos relativos, portanto funciona também em subpasta do GitHub Pages.

@@ -3,13 +3,13 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 6 ANO — Aula integrada com todos os capítulos**.
-Versão 1.0, 24 de dezembro de 2026.
+Versão 2.0, 24 de dezembro de 2026.
 
 ### Livro-base
 
 FRIÇO, Thanguy; CORRÊA, Fabrício. *Tecnologia humana e projeto de vida: 6º ano — alimentação saudável*. Vila Velha: Editora Saúde Brasil, 2021. ISBN 978-65-995802-6-0. Arquivo `LIVRO 6 ANO.pdf` fornecido pelo responsável pela aula.
 
-As sínteses, perguntas e adaptações foram escritas para esta aula a partir dos 29 capítulos do livro. O PDF original não é redistribuído nesta pasta e não foi modificado. A capa em `assets/img/capa-livro-6-ano.webp` foi renderizada do PDF fornecido e recortada para retirar as marcas de impressão. Direitos autorais dos autores e da Editora Saúde Brasil; o uso pedagógico deve observar a autorização aplicável.
+As leituras ampliadas, objetivos, glossários, perguntas, planos de cuidado e adaptações foram escritos para esta aula a partir dos 29 capítulos do livro. O PDF original não é redistribuído nesta pasta e não foi modificado. A capa em `assets/img/capa-livro-6-ano.webp` foi renderizada do PDF fornecido e recortada para retirar as marcas de impressão. Direitos autorais dos autores e da Editora Saúde Brasil; o uso pedagógico deve observar a autorização aplicável.
 
 ### Currículo e referências de curadoria
 
@@ -38,3 +38,8 @@ As quatro versões provisórias de aulas novas do Capítulo 1 e 2 não foram inc
 ### Marcas
 
 “Gemini Notebook”, “Tailwind CSS” e demais nomes citados pertencem a seus titulares; o uso é descritivo e não indica endosso.
+
+
+## BNCC
+
+Os códigos e descrições de habilidades e competências foram transcritos ou resumidos da *Base Nacional Comum Curricular* (BRASIL. MEC, 2018). O estudante vê o quadro “BNCC em foco” em cada missão. A BNCC não traz habilidade específica de alimentação para o 6º ano em Ciências; por isso, a proposta retoma e amplia EF05CI06, EF05CI07 e EF05CI08, avançando com EF06CI05, EF06CI06 e EF06CI07. O detalhamento está no guia do professor.
