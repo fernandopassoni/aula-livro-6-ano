@@ -20,7 +20,7 @@ Esta é a aula integrada do livro inteiro: **29 capítulos** do sumário organiz
 - **Progresso local:** 3 acertos por capítulo; sem ranking, sem notas. O botão de reiniciar apaga apenas este percurso.
 - **Plano de cuidado:** até 2 ações possíveis por capítulo, opcionais e mutáveis, sem caráter de dieta ou prescrição.
 - **Guia do professor:** proposta de 8 encontros, critérios de curadoria para temas sensíveis, adaptações de acessibilidade, gabarito comentado dos 87 desafios e fontes.
-- **Podcasts:** quatro episódios em vídeo, com player, transcrição e nota de curadoria: “A corda verde da boa saúde” (capítulo 1 — abertura, 3 min 19 s), “Equilíbrio no prato, sem culpa” (capítulo 2, Estação 1 — Energia e corpo, 5 min 33 s), “Do pão ao sangue — A viagem da digestão” (capítulo 3, Estação 1, 5 min 53 s) e “Do ar e do alimento à energia” (capítulo 4, Estação 1, 5 min 34 s). Os demais capítulos ainda não têm podcast.
+- **Podcasts:** cinco episódios em vídeo, com player, transcrição e nota de curadoria: “A corda verde da boa saúde” (capítulo 1 — abertura, 3 min 19 s), “Equilíbrio no prato, sem culpa” (capítulo 2, Estação 1 — Energia e corpo, 5 min 33 s), “Do pão ao sangue — A viagem da digestão” (capítulo 3, Estação 1, 5 min 53 s), “Do ar e do alimento à energia” (capítulo 4, Estação 1, 5 min 34 s) e “O que a taxa metabólica basal mede” (capítulo 5, Estação 1, 5 min 53 s). Os demais capítulos ainda não têm podcast.
 - **Capa do livro** e identidade visual desta coleção, com fontes locais.
 
 ## Curadoria
@@ -49,20 +49,22 @@ livro-6-ano/
     ├── img/podcast/capa-equilibrio.webp
     ├── img/podcast/capa-digestao.webp
     ├── img/podcast/capa-ar-energia.webp
+    ├── img/podcast/capa-tmb.webp
     ├── audio/a-corda-verde-da-boa-saude.mp4
     ├── audio/equilibrio-no-prato-sem-culpa.mp4
     ├── audio/do-pao-ao-sangue.mp4
-    └── audio/do-ar-e-do-alimento-a-energia.mp4
+    ├── audio/do-ar-e-do-alimento-a-energia.mp4
+    └── audio/o-que-a-taxa-metabolica-basal-mede.mp4
 ```
 
 ## Editar e regenerar
 
 Use `npm install` e `npm run css` para recompilar o CSS Tailwind; `npm run mobile` gera o arquivo único `Aula_Livro_6_ANO_mobile.html` na pasta `aulas/6ano/`. Todo o funcionamento é offline e os arquivos não usam CDNs. Os dados das 29 missões estão no início de `assets/js/app.js`. A versão anterior usava o localStorage `...-v1`; esta versão usa a chave `...-v2` e começa com progresso novo.
 
-**Cache:** o CSS e o JavaScript são referenciados no HTML como `aula.css?v=2.5` e `app.js?v=2.5`. Ao publicar uma alteração nesses arquivos, aumente o valor de `v` para que o navegador não misture o HTML novo com o CSS/JS guardado da versão anterior.
+**Cache:** o CSS e o JavaScript são referenciados no HTML como `aula.css?v=2.6` e `app.js?v=2.6`. Ao publicar uma alteração nesses arquivos, aumente o valor de `v` para que o navegador não misture o HTML novo com o CSS/JS guardado da versão anterior.
 
 ## Publicação
 
 **Publicado no GitHub Pages:** <https://fernandopassoni.github.io/aula-livro-6-ano/> · [repositório](https://github.com/fernandopassoni/aula-livro-6-ano)
 
-Versão 2.5 — aula integrada com podcasts nos capítulos 2, 3 e 4 e correção dos rótulos no celular — 25 de dezembro de 2026.
+Versão 2.6 — aula integrada com podcasts nos capítulos 2 a 5 — 25 de dezembro de 2026.

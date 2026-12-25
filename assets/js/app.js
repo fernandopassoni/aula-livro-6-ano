@@ -2829,6 +2829,7 @@
     $('#equilibrioPodcast').hidden = m.id !== 2;
     $('#digestaoPodcast').hidden = m.id !== 3;
     $('#arEnergiaPodcast').hidden = m.id !== 4;
+    $('#tmbPodcast').hidden = m.id !== 5;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';

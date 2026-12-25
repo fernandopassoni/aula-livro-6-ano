@@ -21,14 +21,14 @@ if (!link.test(html)) throw new Error('Folha de estilo não encontrada no HTML.'
 html = html.replace(link, `<style>\n${css}\n</style>`);
 
 // 2) Capa e pôster do podcast.
-for (const rel of ['img/capa-livro-6-ano.webp', 'img/podcast/capa-podcast.webp', 'img/podcast/capa-equilibrio.webp', 'img/podcast/capa-digestao.webp', 'img/podcast/capa-ar-energia.webp']) {
+for (const rel of ['img/capa-livro-6-ano.webp', 'img/podcast/capa-podcast.webp', 'img/podcast/capa-equilibrio.webp', 'img/podcast/capa-digestao.webp', 'img/podcast/capa-ar-energia.webp', 'img/podcast/capa-tmb.webp']) {
   const uri = dataUri(path.join(root, 'assets', rel), 'image/webp');
   if (!html.includes(`assets/${rel}`)) throw new Error('Imagem não encontrada no HTML: ' + rel);
   html = html.split(`assets/${rel}`).join(uri);
 }
 
 // 3) Podcasts (os dois episódios em vídeo).
-const audioFiles = ['assets/audio/a-corda-verde-da-boa-saude.mp4', 'assets/audio/equilibrio-no-prato-sem-culpa.mp4', 'assets/audio/do-pao-ao-sangue.mp4', 'assets/audio/do-ar-e-do-alimento-a-energia.mp4'];
+const audioFiles = ['assets/audio/a-corda-verde-da-boa-saude.mp4', 'assets/audio/equilibrio-no-prato-sem-culpa.mp4', 'assets/audio/do-pao-ao-sangue.mp4', 'assets/audio/do-ar-e-do-alimento-a-energia.mp4', 'assets/audio/o-que-a-taxa-metabolica-basal-mede.mp4'];
 html = html.replace(/<a href="assets\/audio\/[^"]+">Baixe o arquivo MP4<\/a>/g, '<span>Use a versão em pasta para baixar o arquivo MP4.</span>');
 for (const audioFile of audioFiles) {
   if (!html.includes(audioFile)) throw new Error('Áudio do podcast não encontrado no HTML: ' + audioFile);

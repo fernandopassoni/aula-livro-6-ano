@@ -254,6 +254,8 @@ Digestão, circulação e respiração trabalham em conjunto. Se um deles não f
 
 ### 5. Taxa metabólica basal
 
+**Podcast:** “O que a taxa metabólica basal mede” (5 min 53 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 16–17  
 **Objetivos de aprendizagem:**
 
