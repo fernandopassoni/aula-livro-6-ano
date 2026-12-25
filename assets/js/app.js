@@ -2815,7 +2815,7 @@
     $('#missionStation').textContent = st.kicker + ' · ' + st.title;
     $('#missionProgress').textContent = `Capítulo ${m.id} de ${TOTAL}`;
     $('#missionTitle').textContent = m.title;
-    $('#missionMeta').textContent = `Capítulo ${m.id} • p. ${m.pages} • leitura ampliada, 3 desafios e BNCC`;
+    $('#missionMeta').textContent = `Capítulo ${m.id} • p. ${m.pages} • leitura ampliada e 3 desafios`;
     renderReading(m); renderQuiz(m); renderPlan(m);
     $('#missionGlossaryDetails').open = false;
     $('#missionFeedback').textContent = '';

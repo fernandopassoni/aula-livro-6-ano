@@ -1,6 +1,6 @@
 # Livro 6 ANO — Expedição Bem-Estar
 
-**Versão 2.0 — aula aprofundada.**
+**Versão 2.1 — aula aprofundada, com correções de responsividade e cache.**
 
 ## Publicado
 

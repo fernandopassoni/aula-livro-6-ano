@@ -682,3 +682,12 @@
     .reading-section p { font-size: .9rem; }
     .quiz-item h3 { font-size: .99rem; }
   }
+
+  /* Responsividade — ajustes finos e alvos de toque */
+  @media (max-width: 639px) {
+    .btn, .mobile-view-toggle, .icon-round-btn { min-height: 2.75rem; }
+    .icon-round-btn { width: 2.75rem; height: 2.75rem; }
+    .quiz-choice { min-height: 2.75rem; }
+    .progress-chip { font-size: .7rem; padding: .4rem .52rem; }
+    .mobile-view-toggle { font-size: .72rem; padding: .45rem .55rem; }
+  }

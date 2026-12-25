@@ -53,8 +53,10 @@ livro-6-ano/
 
 Use `npm install` e `npm run css` para recompilar o CSS Tailwind; `npm run mobile` gera o arquivo único `Aula_Livro_6_ANO_mobile.html` na pasta `aulas/6ano/`. Todo o funcionamento é offline e os arquivos não usam CDNs. Os dados das 29 missões estão no início de `assets/js/app.js`. A versão anterior usava o localStorage `...-v1`; esta versão usa a chave `...-v2` e começa com progresso novo.
 
+**Cache:** o CSS e o JavaScript são referenciados no HTML como `aula.css?v=2.1` e `app.js?v=2.1`. Ao publicar uma alteração nesses arquivos, aumente o valor de `v` para que o navegador não misture o HTML novo com o CSS/JS guardado da versão anterior.
+
 ## Publicação
 
 **Publicado no GitHub Pages:** <https://fernandopassoni.github.io/aula-livro-6-ano/> · [repositório](https://github.com/fernandopassoni/aula-livro-6-ano)
 
-Versão 2.0 — aula integrada aprofundada — 24 de dezembro de 2026.
+Versão 2.1 — aula integrada aprofundada, com correções de responsividade e cache — 24 de dezembro de 2026.

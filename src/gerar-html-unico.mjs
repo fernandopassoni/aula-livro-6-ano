@@ -16,8 +16,8 @@ for (const font of ['fredoka-latin-wght-normal.woff2', 'nunito-sans-latin-wght-n
   css = css.split(`url(../fonts/${font})`).join(`url(${uri})`);
 }
 if (css.toLowerCase().includes('</style')) throw new Error('O CSS contém </style>.');
-const link = '<link rel="stylesheet" href="assets/css/aula.css">';
-if (!html.includes(link)) throw new Error('Folha de estilo não encontrada no HTML.');
+const link = /<link rel="stylesheet" href="assets\/css\/aula\.css(?:\?[^\"]*)?">/;
+if (!link.test(html)) throw new Error('Folha de estilo não encontrada no HTML.');
 html = html.replace(link, `<style>\n${css}\n</style>`);
 
 // 2) Capa e pôster do podcast.
@@ -37,7 +37,8 @@ if (html.split('data:video/mp4;base64,').length !== 2) throw new Error('O MP4 de
 // 4) Aplicação JS.
 let scripts = 0;
 html = html.replace(/<script src="([^"]+)"><\/script>/g, (_, rel) => {
-  const code = fs.readFileSync(path.join(root, rel), 'utf8');
+  const file = rel.split('?')[0];
+  const code = fs.readFileSync(path.join(root, file), 'utf8');
   if (code.toLowerCase().includes('</script')) throw new Error('O script ' + rel + ' contém </script>.');
   scripts += 1;
   return `<script>\n${code}\n</script>`;
