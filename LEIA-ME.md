@@ -21,7 +21,7 @@ Esta é a aula integrada do livro inteiro: **29 capítulos** do sumário organiz
 - **Progresso local:** 3 acertos por capítulo; sem ranking, sem notas. O botão de reiniciar apaga apenas este percurso.
 - **Plano de cuidado:** até 2 ações possíveis por capítulo, opcionais e mutáveis, sem caráter de dieta ou prescrição.
 - **Guia do professor:** proposta de 8 encontros, critérios de curadoria para temas sensíveis, adaptações de acessibilidade, gabarito comentado dos 87 desafios e fontes.
-- **Podcasts:** dez episódios em vídeo, com player, transcrição e nota de curadoria: “A corda verde da boa saúde” (capítulo 1 — abertura, 3 min 19 s); na Estação 1, “Equilíbrio no prato, sem culpa” (capítulo 2, 5 min 33 s), “Do pão ao sangue — A viagem da digestão” (capítulo 3, 5 min 53 s), “Do ar e do alimento à energia” (capítulo 4, 5 min 34 s), “O que a taxa metabólica basal mede” (capítulo 5, 5 min 53 s), “Do que nosso corpo precisa?” (capítulo 6, 5 min 27 s) e “Índice glicêmico” (capítulo 7, 5 min 46 s); na Estação 2, “Carboidratos” (capítulo 8, 6 min 16 s), “Proteínas” (capítulo 9, 5 min 47 s) e “Vegetarianismo” (capítulo 10, 5 min 46 s). Os demais capítulos ainda não têm podcast.
+- **Podcasts:** onze episódios em vídeo, com player, transcrição e nota de curadoria: “A corda verde da boa saúde” (capítulo 1 — abertura, 3 min 19 s); na Estação 1, “Equilíbrio no prato, sem culpa” (capítulo 2, 5 min 33 s), “Do pão ao sangue — A viagem da digestão” (capítulo 3, 5 min 53 s), “Do ar e do alimento à energia” (capítulo 4, 5 min 34 s), “O que a taxa metabólica basal mede” (capítulo 5, 5 min 53 s), “Do que nosso corpo precisa?” (capítulo 6, 5 min 27 s) e “Índice glicêmico” (capítulo 7, 5 min 46 s); na Estação 2, “Carboidratos” (capítulo 8, 6 min 16 s), “Proteínas” (capítulo 9, 5 min 47 s), “Vegetarianismo” (capítulo 10, 5 min 46 s) e “Lipídios ou gorduras” (capítulo 11, 5 min 48 s). Os demais capítulos ainda não têm podcast.
 - **Capa do livro** e identidade visual desta coleção, com fontes locais.
 
 ## Curadoria
@@ -56,6 +56,7 @@ livro-6-ano/
     ├── img/podcast/capa-carboidratos.webp
     ├── img/podcast/capa-proteinas.webp
     ├── img/podcast/capa-vegetarianismo.webp
+    ├── img/podcast/capa-lipidios.webp
     ├── audio/a-corda-verde-da-boa-saude.mp4
     ├── audio/equilibrio-no-prato-sem-culpa.mp4
     ├── audio/do-pao-ao-sangue.mp4
@@ -65,17 +66,18 @@ livro-6-ano/
     ├── audio/indice-glicemico.mp4
     ├── audio/carboidratos.mp4
     ├── audio/proteinas.mp4
-    └── audio/vegetarianismo.mp4
+    ├── audio/vegetarianismo.mp4
+    └── audio/lipidios-ou-gorduras.mp4
 ```
 
 ## Editar e regenerar
 
 Use `npm install` e `npm run css` para recompilar o CSS Tailwind; `npm run mobile` gera o arquivo único `Aula_Livro_6_ANO_mobile.html` na pasta `aulas/6ano/`. Todo o funcionamento é offline e os arquivos não usam CDNs. Os dados das 29 missões estão no início de `assets/js/app.js`. A versão anterior usava o localStorage `...-v1`; esta versão usa a chave `...-v2` e começa com progresso novo.
 
-**Cache:** o CSS e o JavaScript são referenciados no HTML como `aula.css?v=2.14` e `app.js?v=2.14`. Ao publicar uma alteração nesses arquivos, aumente o valor de `v` para que o navegador não misture o HTML novo com o CSS/JS guardado da versão anterior.
+**Cache:** o CSS e o JavaScript são referenciados no HTML como `aula.css?v=2.15` e `app.js?v=2.15`. Ao publicar uma alteração nesses arquivos, aumente o valor de `v` para que o navegador não misture o HTML novo com o CSS/JS guardado da versão anterior.
 
 ## Publicação
 
 **Publicado no GitHub Pages:** <https://fernandopassoni.github.io/aula-livro-6-ano/> · [repositório](https://github.com/fernandopassoni/aula-livro-6-ano)
 
-Versão 2.14 — aula integrada com podcasts nos capítulos 2 a 10, botão “Home” e título corrigido — 25 de dezembro de 2026.
+Versão 2.15 — aula integrada com podcasts nos capítulos 2 a 11, botão “Home” e título corrigido — 25 de dezembro de 2026.

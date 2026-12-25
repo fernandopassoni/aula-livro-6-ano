@@ -632,6 +632,8 @@ Algumas pessoas vegetarianas ouvem que sua comida é “incompleta” ou que “
 
 ### 11. Lipídios ou gorduras
 
+**Podcast:** “Lipídios ou gorduras” (5 min 48 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 38–43  
 **Objetivos de aprendizagem:**
 

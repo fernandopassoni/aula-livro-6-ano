@@ -2835,6 +2835,7 @@
     $('#carboidratosPodcast').hidden = m.id !== 8;
     $('#proteinasPodcast').hidden = m.id !== 9;
     $('#vegetarianismoPodcast').hidden = m.id !== 10;
+    $('#lipidiosPodcast').hidden = m.id !== 11;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
