@@ -691,3 +691,14 @@
     .progress-chip { font-size: .7rem; padding: .4rem .52rem; }
     .mobile-view-toggle { font-size: .72rem; padding: .45rem .55rem; }
   }
+
+  /* Correção de responsividade dos rótulos (ex.: "Mostre o que entendeu • 3 desafios") */
+  .step-kicker, .eyebrow {
+    display: block;
+    white-space: normal;
+    text-wrap: pretty;
+  }
+  .step-kicker::before, .eyebrow::before {
+    margin-right: .4rem;
+    vertical-align: .05em;
+  }

@@ -1,6 +1,6 @@
 # Livro 6 ANO — Expedição Bem-Estar
 
-**Versão 2.4 — aula aprofundada, com podcasts nos capítulos 2, 3 e 4.**
+**Versão 2.5 — aula aprofundada, com podcasts nos capítulos 2, 3 e 4 e correção dos rótulos no celular.**
 
 ## Publicado
 
