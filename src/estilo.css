@@ -741,3 +741,6 @@
 
   /* Evita que o destaque de "todo o livro" cubra os descendentes de "expedição" */
   .book-hero h1 { line-height: 1.22; }
+
+  /* Evita que o destaque de "Livro 6 ANO" cubra os descendentes da linha anterior no guia do professor */
+  .teacher-hero h1 { line-height: 1.22; }
