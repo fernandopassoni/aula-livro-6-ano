@@ -130,6 +130,8 @@ Para avaliar o que é possível, entram dinheiro, tempo, transporte, moradia, qu
 
 ### 3. Transformando os alimentos em energia
 
+**Podcast:** “Do pão ao sangue — A viagem da digestão” (5 min 53 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 12–13  
 **Objetivos de aprendizagem:**
 

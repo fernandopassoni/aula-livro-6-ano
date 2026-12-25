@@ -2827,6 +2827,7 @@
     $('#missionTakeawayText').textContent = done ? m.takeaway : '';
     $('#openingPodcast').hidden = m.id !== 1;
     $('#equilibrioPodcast').hidden = m.id !== 2;
+    $('#digestaoPodcast').hidden = m.id !== 3;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';

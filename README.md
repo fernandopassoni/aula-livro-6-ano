@@ -1,6 +1,6 @@
 # Livro 6 ANO — Expedição Bem-Estar
 
-**Versão 2.2 — aula aprofundada, com podcast no capítulo 2.**
+**Versão 2.3 — aula aprofundada, com podcasts nos capítulos 2 e 3.**
 
 ## Publicado
 
@@ -17,7 +17,7 @@ Aula-mãe mobile-first e offline com **29 capítulos do LIVRO 6 ANO — Alimenta
 - progresso local, sem notas, ranking ou cadastro;
 - passaporte do livro, com opção de imprimir/salvar PDF;
 - guia do professor com plano de 8 encontros, curadoria de temas sensíveis, acessibilidade e gabarito comentado dos 87 desafios;
-- dois podcasts em vídeo, com transcrição e nota de curadoria: “A corda verde da boa saúde” (capítulo 1, 3 min 19 s) e “Equilíbrio no prato, sem culpa” (capítulo 2 da Estação 1 — Energia e corpo, 5 min 33 s).
+- três podcasts em vídeo, com transcrição e nota de curadoria: “A corda verde da boa saúde” (capítulo 1, 3 min 19 s), “Equilíbrio no prato, sem culpa” (capítulo 2 da Estação 1 — Energia e corpo, 5 min 33 s) e “Do pão ao sangue — A viagem da digestão” (capítulo 3 da Estação 1, 5 min 53 s).
 
 A página foi testada em celular e computador, sem rede. Usa caminhos relativos, portanto funciona também em subpasta do GitHub Pages.
 
