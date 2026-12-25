@@ -569,6 +569,8 @@ Os rótulos “alto valor biológico” podem incentivar julgamentos: alimento d
 
 ### 10. Vegetarianismo
 
+**Podcast:** “Vegetarianismo” (5 min 46 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 34–37  
 **Objetivos de aprendizagem:**
 
