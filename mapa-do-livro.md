@@ -507,6 +507,8 @@ Arroz, pão, macarrão, batata, mandioca e cereais fornecem amido; frutas e leit
 
 ### 9. Proteínas
 
+**Podcast:** “Proteínas” (5 min 47 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 28–33  
 **Objetivos de aprendizagem:**
 
