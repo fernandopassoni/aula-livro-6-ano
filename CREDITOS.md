@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 6 ANO — Aula integrada com todos os capítulos**.
-Versão 2.10, 25 de dezembro de 2026.
+Versão 2.11, 25 de dezembro de 2026.
 
 ### Livro-base
 

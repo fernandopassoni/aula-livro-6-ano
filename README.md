@@ -1,6 +1,6 @@
 # Livro 6 ANO — Expedição Bem-Estar
 
-**Versão 2.10 — aula aprofundada, com podcasts nos capítulos 2 a 7 e botão “Home” no topo fixo.**
+**Versão 2.11 — aula aprofundada, com podcasts nos capítulos 2 a 7, botão “Home” e correção da sobreposição no título.**
 
 ## Publicado
 
