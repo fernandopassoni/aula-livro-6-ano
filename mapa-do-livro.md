@@ -316,6 +316,8 @@ O que é útil para a vida é entender a ideia: o corpo precisa de energia bási
 
 ### 6. Do que nosso corpo precisa?
 
+**Podcast:** “Do que nosso corpo precisa?” (5 min 27 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 18–19  
 **Objetivos de aprendizagem:**
 
