@@ -694,6 +694,8 @@ Para escolher, olhe a quantidade, a frequência e o que acompanha. Cozinhar, tem
 
 ### 12. Vitaminas
 
+**Podcast:** “Vitaminas” (6 min 01 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 44–51  
 **Objetivos de aprendizagem:**
 
