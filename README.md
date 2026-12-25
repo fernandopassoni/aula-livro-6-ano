@@ -1,0 +1,38 @@
+# Livro 6 ANO — Expedição Bem-Estar
+
+## Publicação
+
+**Esta versão está pronta localmente. O GitHub Pages ainda não foi publicado.**
+
+URL prevista, quando houver autorização: <https://fernandopassoni.github.io/aula-livro-6-ano/> · Repositório previsto: <https://github.com/fernandopassoni/aula-livro-6-ano>
+
+Aula-mãe mobile-first e offline com **29 capítulos do LIVRO 6 ANO — Alimentação saudável**, em quatro estações: Energia e corpo; Os nutrientes em cena; Escolhas, corpo e mente; Da cozinha ao rótulo.
+
+## O que o site contém
+
+- mapa clicável com todos os 29 capítulos;
+- uma missão curta por capítulo: ideia-chave, desafio de três alternativas, feedback e frase para guardar;
+- progresso local, sem notas, ranking ou cadastro;
+- passaporte do livro, com opção de imprimir/salvar PDF;
+- guia do professor com plano de 7 encontros, curadoria de temas sensíveis, acessibilidade e respostas comentadas;
+- podcast de abertura “A corda verde da boa saúde” (3 min 19 s), com transcrição e nota de curadoria.
+
+A página foi testada em celular e computador, sem rede. Usa caminhos relativos, portanto funciona também em subpasta do GitHub Pages.
+
+## Como atualizar
+
+Edite os arquivos e envie o commit:
+
+```bash
+git add -A
+git commit -m "Atualizar aula"
+git push
+```
+
+O GitHub Pages refaz o deploy a cada push na branch `main`. A configuração usada é **Settings → Pages → Deploy from a branch → main → / (root)**. O arquivo `.nojekyll` evita o processamento como Jekyll.
+
+Se for necessário recriar a publicação: crie um repositório público vazio, adicione o remoto, envie `main` e ative o Pages nessa configuração.
+
+## Observação
+
+A hospedagem é estática e pública: qualquer pessoa com a URL pode abrir. O progresso fica apenas no `localStorage` do navegador de cada dispositivo. O livro-base e o PDF original não são redistribuídos; consulte `CREDITOS.md`.

@@ -1,0 +1,14 @@
+{
+  "name": "expedicao-bem-estar-livro-6-ano",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aula-mãe mobile-first e offline com todos os capítulos do Livro 6 ANO — Alimentação saudável",
+  "scripts": {
+    "css": "tailwindcss -i ./src/estilo.css -o ./assets/css/aula.css --minify",
+    "mobile": "node ./src/gerar-html-unico.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}

@@ -1,0 +1,40 @@
+# Créditos e licenças
+
+## Aula-mãe
+
+**Expedição Bem-Estar — Livro 6 ANO — Aula integrada com todos os capítulos**.
+Versão 1.0, 24 de dezembro de 2026.
+
+### Livro-base
+
+FRIÇO, Thanguy; CORRÊA, Fabrício. *Tecnologia humana e projeto de vida: 6º ano — alimentação saudável*. Vila Velha: Editora Saúde Brasil, 2021. ISBN 978-65-995802-6-0. Arquivo `LIVRO 6 ANO.pdf` fornecido pelo responsável pela aula.
+
+As sínteses, perguntas e adaptações foram escritas para esta aula a partir dos 29 capítulos do livro. O PDF original não é redistribuído nesta pasta e não foi modificado. A capa em `assets/img/capa-livro-6-ano.webp` foi renderizada do PDF fornecido e recortada para retirar as marcas de impressão. Direitos autorais dos autores e da Editora Saúde Brasil; o uso pedagógico deve observar a autorização aplicável.
+
+### Currículo e referências de curadoria
+
+- BRASIL. Ministério da Educação. *Base Nacional Comum Curricular*. Brasília: MEC, 2018.
+- BRASIL. Ministério da Saúde. *Guia Alimentar para a População Brasileira*. 2. ed. Brasília, 2014.
+
+### Podcast e transcrição
+
+- **Arquivo:** `assets/audio/a-corda-verde-da-boa-saude.mp4`.
+- **Título exibido:** “A corda verde da boa saúde”.
+- **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 3 min 19 s; em português.
+- **Origem:** áudio fornecido pelo responsável pela aula (`1-A_corda_verde_da_boa_saúde.mp4`). O quadro de abertura indica “Audio Overview” e “Gemini Notebook”; os metadados não declaram autoria individual. Os direitos permanecem de seus titulares e não há licença aberta declarada.
+- **Uso:** integrado à missão 1, com player nativo e transcrição em HTML. A capa `assets/img/podcast/capa-podcast.webp` é o primeiro quadro do MP4.
+- **Transcrição:** gerada localmente com Whisper e revisada para pontuação e palavras. O áudio descreve e interpreta a ilustração de abertura e fala em “lanches pesados” e “alimentos frescos”; a nota de curadoria problematiza a divisão moral entre alimentos.
+
+### Tipografia e tecnologia
+
+- Fredoka e Nunito Sans — SIL Open Font License 1.1. Arquivos e licenças em `assets/fonts/licenses/`.
+- Tailwind CSS 4.3.5 — MIT. O CSS foi compilado localmente; não há CDN.
+- Nenhuma imagem de banco, biblioteca de ícones de terceiros ou rastreador foi adicionada além dos arquivos citados.
+
+### O que não foi usado
+
+As quatro versões provisórias de aulas novas do Capítulo 1 e 2 não foram incorporadas a esta aula-mãe. Seus arquivos permanecem separados no projeto.
+
+### Marcas
+
+“Gemini Notebook”, “Tailwind CSS” e demais nomes citados pertencem a seus titulares; o uso é descritivo e não indica endosso.

@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f2e6">
+  <meta name="description" content="Expedição Bem-Estar — Livro 6 ANO. Uma viagem por todos os 29 capítulos de Alimentação saudável, com missões, desafios, curadoria e guia do professor.">
+  <title>Livro 6 ANO — Expedição Bem-Estar</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23173f35'/%3E%3Ccircle cx='32' cy='32' r='21' fill='%23f3ca62'/%3E%3Cpath d='M43 20 35 37 21 44l8-17z' fill='%23173f35'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23fffdf7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/aula.css">
+</head>
+<body data-view="student">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+    <symbol id="icon-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+  </svg>
+
+  <header class="app-header print-hide">
+    <div class="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2.5 md:px-7">
+      <button type="button" id="brandHome" class="brand flex min-w-0 items-center gap-3 rounded-xl text-left" aria-label="Expedição Bem-Estar — ir para o mapa do livro">
+        <span class="brand-mark" aria-hidden="true">6</span>
+        <span class="min-w-0">
+          <span class="brand-kicker block truncate">Expedição Bem-Estar</span>
+          <span class="brand-sub block truncate">Livro 6 ANO</span>
+          <span class="brand-mobile">Livro 6</span>
+        </span>
+      </button>
+      <div class="flex flex-wrap items-center justify-end gap-2">
+        <div id="progressChip" class="progress-chip" aria-live="polite" aria-label="0 de 29 missões concluídas">
+          <span id="progressText">0 de 29</span>
+        </div>
+        <div class="view-tabs" role="tablist" aria-label="Escolher visão do livro">
+          <button class="tab-btn" id="tab-student" type="button" role="tab" aria-selected="true" aria-controls="view-student" tabindex="0">Aluno(a)</button>
+          <button class="tab-btn" id="tab-teacher" type="button" role="tab" aria-selected="false" aria-controls="view-teacher" tabindex="-1">Professor(a)</button>
+        </div>
+        <button class="tab-btn mobile-view-toggle" id="mobileViewToggle" type="button" aria-label="Abrir área do professor">Professor(a)</button>
+        <button class="icon-round-btn reset-print-hide" id="resetBtn" type="button" title="Recomeçar expedição" aria-label="Recomeçar expedição">
+          <span aria-hidden="true" style="font-size:1.15rem;line-height:1">↺</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="mx-4 mt-4 rounded-2xl border-2 border-coral-deep bg-coral-soft p-4 font-bold">Ative o JavaScript para usar o mapa interativo. O guia do professor e o crédito do livro estão disponíveis nesta página.</div>
+  </noscript>
+  <div id="storageNotice" class="mx-auto mt-4 max-w-[1280px] px-4 md:px-7 print-hide" hidden>
+    <p class="rounded-2xl border-2 border-coral-deep bg-coral-soft p-3 text-sm font-bold">Neste navegador, o progresso não poderá ser salvo ao fechar a página. Você ainda pode fazer a aula normalmente.</p>
+  </div>
+
+  <main id="conteudo" tabindex="-1">
+    <div id="view-student" role="tabpanel" aria-labelledby="tab-student">
+      <div class="page-shell">
+        <section id="mapView" aria-labelledby="mapTitle">
+          <section class="book-hero">
+            <div class="book-hero-copy">
+              <p class="eyebrow">Livro 6 ANO <span aria-hidden="true">•</span> Projeto Escola Saudável</p>
+              <h1 id="mapTitle" tabindex="-1">Uma expedição por <span class="book-mark">todo o livro</span></h1>
+              <p class="book-hero-lead">29 capítulos, quatro estações e uma pergunta que atravessa tudo: como a comida, o corpo e as nossas escolhas participam da saúde?</p>
+              <div class="book-hero-actions">
+                <button class="btn btn-primary" id="startBtn" type="button">Começar pelo capítulo 1</button>
+                <button class="btn btn-secondary" id="passportBtn" type="button">Meu passaporte</button>
+              </div>
+              <ul class="hero-facts" aria-label="Resumo da expedição">
+                <li><strong>29</strong> capítulos</li>
+                <li><strong>4</strong> estações</li>
+                <li><strong>Sem</strong> ranking</li>
+              </ul>
+            </div>
+            <figure class="book-cover">
+              <img src="assets/img/capa-livro-6-ano.webp" width="1032" height="1410" alt="Capa do LIVRO 6 ANO — Alimentação saudável, do Projeto Escola Saudável." decoding="async">
+              <figcaption>Livro 6 ANO — Alimentação saudável</figcaption>
+            </figure>
+          </section>
+
+          <section class="how-it-works" aria-labelledby="howItWorks">
+            <h2 id="howItWorks">Como funciona</h2>
+            <div class="how-grid">
+              <article class="how-card"><span class="how-num" aria-hidden="true">1</span><h3>Investigue</h3><p>Leia a ideia-chave de cada capítulo. São textos curtos para dar um mapa do assunto.</p></article>
+              <article class="how-card"><span class="how-num" aria-hidden="true">2</span><h3>Desafie-se</h3><p>Escolha a alternativa que combina melhor com o que você leu. Pode tentar de novo sem pressa.</p></article>
+              <article class="how-card"><span class="how-num" aria-hidden="true">3</span><h3>Guarde uma ideia</h3><p>Cada missão termina com uma frase para levar. O seu progresso fica salvo neste dispositivo.</p></article>
+            </div>
+          </section>
+
+          <section class="book-map" aria-labelledby="bookMapTitle">
+            <div class="map-section-head">
+              <div>
+                <p class="eyebrow">O mapa</p>
+                <h2 id="bookMapTitle">29 capítulos, 4 estações</h2>
+              </div>
+              <p class="map-section-note">Você pode seguir na ordem ou escolher qualquer capítulo. As estações agrupam temas; não são uma fila obrigatória.</p>
+            </div>
+            <div id="stations"></div>
+          </section>
+
+          <footer class="map-footer">
+            <p>Material adaptado do livro <em>Tecnologia humana e projeto de vida: 6º ano — Alimentação saudável</em>, de Thanguy Friço e Fabrício Corrêa (Editora Saúde Brasil, 2021).</p>
+          </footer>
+        </section>
+
+        <section id="missionView" hidden aria-labelledby="missionTitle">
+          <div class="mission-topbar">
+            <button type="button" id="backToMap" class="btn btn-ghost btn-small"><span aria-hidden="true">←</span> Mapa do livro</button>
+            <span class="mission-progress" id="missionProgress"></span>
+          </div>
+
+          <article class="mission-paper">
+            <p class="eyebrow" id="missionStation"></p>
+            <h1 id="missionTitle" tabindex="-1"></h1>
+            <p class="mission-meta" id="missionMeta"></p>
+
+            <section class="mission-block" aria-labelledby="ideaHeading">
+              <h2 id="ideaHeading">Ideia-chave</h2>
+              <p class="mission-idea" id="missionIdea"></p>
+            </section>
+
+            <section class="mission-block quiz-block" aria-labelledby="quizHeading">
+              <h2 id="quizHeading">Desafio</h2>
+              <p id="missionQuestion"></p>
+              <div id="missionChoices" class="quiz-choices" role="group" aria-labelledby="missionQuestion"></div>
+              <p id="missionFeedback" class="quiz-feedback" role="status" aria-live="polite" tabindex="-1"></p>
+            </section>
+
+            <section id="missionTakeaway" class="mission-block mission-takeaway" aria-labelledby="takeawayHeading" hidden>
+              <h2 id="takeawayHeading">Para guardar</h2>
+              <p id="missionTakeawayText"></p>
+            </section>
+
+            <section id="openingPodcast" class="podcast-box" aria-labelledby="podcastTitle" hidden>
+              <p class="eyebrow">Podcast de abertura do livro</p>
+              <h2 id="podcastTitle">A corda verde da boa saúde</h2>
+              <p class="podcast-meta">Audio Overview <span aria-hidden="true">•</span> 3 min 19 s <span aria-hidden="true">•</span> em português</p>
+              <p class="podcast-note"><strong>Para ouvir com olhar crítico.</strong> O podcast descreve e interpreta a ilustração de abertura, usando a metáfora da corda verde. Ele fala em “lanches pesados” e “alimentos frescos” e propõe “equilíbrio em movimento”. A imagem e o áudio podem sugerir uma divisão moral entre alimentos; a aula convida a questionar: alimentos não são heróis nem vilões, equilíbrio não é regra fixa e saúde depende também de contexto, acesso, cultura e prazer.</p>
+              <video id="podcastPlayer" class="podcast-video" controls playsinline preload="metadata" poster="assets/img/podcast/capa-podcast.webp" width="720" height="1280" aria-label="Podcast em vídeo: A corda verde da boa saúde. Duração: 3 minutos e 19 segundos.">
+                <source src="assets/audio/a-corda-verde-da-boa-saude.mp4" type="video/mp4">
+                Seu navegador não conseguiu carregar o player. <a href="assets/audio/a-corda-verde-da-boa-saude.mp4">Baixe o arquivo MP4</a>.
+              </video>
+              <details class="transcript-details">
+                <summary>Ler a transcrição do podcast</summary>
+                <div class="podcast-transcript">
+                  <p>Imagine um céu azul aberto, com nuvens claras. No meio desse espaço, você vê uma pessoa de terno branco, de costas, equilibrada sobre uma corda verde. Os dois braços ficam abertos para os lados, buscando firmeza. Essa corda não liga dois prédios. Ela se estende entre dois blocos opostos de comida.</p>
+                  <p>No alto, em letras azuis, aparece o título da imagem: A importância da alimentação para uma boa saúde. E fica a pergunta: o que é, de verdade, encontrar equilíbrio no que você come para manter a saúde?</p>
+                  <p>Tem um detalhe na corda verde. Ela se prolonga direto das folhas verdes, lá na ponta direita. A imagem já sugere que boa saúde não acontece no automático. Exige equilíbrio.</p>
+                  <p>E o que ocupa cada extremidade dessa travessia? À esquerda, a ilustração empilha lanches pesados em tamanho gigante, muito maiores do que a figura sobre a corda. Ali, aparecem um hambúrguer, batatas fritas, uma fatia de pizza de peperoni e tiras de bacon. Um bloco denso, que puxa a atenção na hora. Essa escala enorme não está ali por acaso. Ela dá peso visual àquele lado. Mostra como esses excessos facilmente ganham espaço quando você olha para o próprio prato.</p>
+                  <p>Agora, passe para a outra ponta, à direita. O clima muda por inteiro. Em vez da pilha pesada, surge um conjunto de alimentos frescos, também gigantes. Tem folhas verdes, uma posta de salmão, brócolis, uma maçã vermelha e meia laranja. Logo abaixo deles, no rodapé, um rótulo simples dá nome a esse lado: “Alimentação saudável”.</p>
+                  <p>Os dois extremos dividem o mesmo céu. De um lado, o peso dos lanches. Do outro, o frescor que desenha uma alimentação saudável. Só que existe um detalhe decisivo nessa cena. A pessoa não está parada no meio. Ela ainda fica mais próxima dos lanches pesados, à esquerda. Mas a corda verde segue adiante, rumo às verduras, às frutas e ao salmão. E o título sobre boa saúde paira exatamente acima desse conjunto fresco.</p>
+                  <p>Isso vira o sentido da metáfora. Equilíbrio, aqui, não é ficar parado no meio dos dois extremos. É a direção que você sustenta enquanto caminha. Cuidar da saúde no dia a dia passa por esse equilíbrio em movimento. Ir deixando os lanches pesados para trás e dar mais espaço no prato para frutas, verduras e peixes.</p>
+                </div>
+                <p class="transcript-note">Transcrição automática, revisada para pontuação e palavras. O texto reproduz o áudio, inclusive as simplificações indicadas na nota acima.</p>
+              </details>
+              <p class="podcast-source">Arquivo de áudio fornecido para esta aula. O quadro de abertura do vídeo indica “Audio Overview” e “Gemini Notebook”. Duração real: 3 min 19 s. O player e a transcrição funcionam offline.</p>
+            </section>
+
+            <nav class="mission-nav" aria-label="Navegar entre capítulos">
+              <button type="button" id="prevMission" class="btn btn-secondary btn-small"><span aria-hidden="true">←</span> Capítulo anterior</button>
+              <button type="button" id="nextMission" class="btn btn-primary btn-small">Próximo capítulo <span aria-hidden="true">→</span></button>
+            </nav>
+          </article>
+        </section>
+
+        <section id="passportView" hidden aria-labelledby="passportTitle">
+          <div class="mission-topbar">
+            <button type="button" id="passportBack" class="btn btn-ghost btn-small"><span aria-hidden="true">←</span> Mapa do livro</button>
+          </div>
+          <article class="passport-card">
+            <p class="eyebrow">Passaporte da expedição</p>
+            <h1 id="passportTitle" tabindex="-1">Sua viagem pelo livro</h1>
+            <p id="passportCount" class="passport-count"></p>
+            <div class="passport-ruler" aria-hidden="true"><span id="passportFill"></span></div>
+            <div id="passportList"></div>
+            <div class="passport-actions">
+              <button type="button" id="printPassportBtn" class="btn btn-secondary btn-small">Imprimir / salvar PDF</button>
+            </div>
+          </article>
+        </section>
+      </div>
+    </div>
+
+    <div id="view-teacher" role="tabpanel" aria-labelledby="tab-teacher" hidden>
+      <div class="page-shell">
+        <header class="teacher-hero">
+          <p class="eyebrow">Guia do professor(a) <span aria-hidden="true">•</span> livro inteiro</p>
+          <h1 id="teacherTitle" tabindex="-1">Uma expedição pelo <span class="book-mark">Livro 6 ANO</span></h1>
+          <p class="teacher-lead">29 capítulos, 4 estações e uma sequência de missões curtas para atravessar o livro sem transformar cada página em prova. Cada missão trabalha uma ideia-chave, um desafio de compreensão e uma frase para guardar.</p>
+          <div class="teacher-tags">
+            <span class="tag">29 capítulos</span><span class="tag sun">4 estações</span><span class="tag coral">1 passaporte</span><span class="tag sky">Sem ranking</span>
+          </div>
+        </header>
+
+        <section class="teacher-section" aria-labelledby="docenciaTitle">
+          <p class="eyebrow">01 <span aria-hidden="true">•</span> Antes de começar</p>
+          <h2 id="docenciaTitle" class="teacher-heading">Como usar esta aula</h2>
+          <div class="teacher-two-col">
+            <article class="teacher-card">
+              <h3 class="teacher-card-title">O que o estudante faz</h3>
+              <ul class="teacher-list">
+                <li>Escolhe capítulos pelo <strong>mapa</strong> ou segue a ordem sugerida.</li>
+                <li>Lê a <strong>ideia-chave</strong>, responde ao <strong>desafio</strong> e pode tentar de novo.</li>
+                <li>Registra a <strong>frase para guardar</strong> e acompanha o próprio progresso.</li>
+                <li>Ao final, consulta o <strong>passaporte</strong>: os capítulos visitados e suas ideias.</li>
+              </ul>
+            </article>
+            <article class="teacher-card">
+              <h3 class="teacher-card-title">Como o mapa funciona</h3>
+              <p>O livro foi organizado em quatro estações temáticas. O estudante não precisa percorrer todos os capítulos em um único dia e pode pular diretamente para um assunto. O progresso fica salvo apenas no <code>localStorage</code> do navegador usado: não é nota, ranking ou diagnóstico.</p>
+              <p class="mt-2"><strong>29 missões curtas podem virar:</strong> aquecimento de aula, tarefa de casa, centro de rotação ou percurso individual. A sugestão abaixo é um ponto de partida, não uma prescrição.</p>
+            </article>
+          </div>
+          <div class="callout sky mt-4"><strong>Não é uma prova.</strong> As missões são formativas: o erro é uma pista. Evite atribuir pontos ou comparar o número de capítulos concluídos entre estudantes. O passaporte é um registro pessoal de percurso.</div>
+          <details class="teacher-details mt-4">
+            <summary>Plano sugerido em 7 encontros</summary>
+            <ol class="lesson-plan">
+              <li><strong>Encontro 1 — O mapa e o capítulo 1:</strong> acolher o grupo, explorar o livro impresso e começar pelo capítulo 1 e pelo podcast de abertura.</li>
+              <li><strong>Encontros 2 — Energia:</strong> capítulos 1–4. Pergunta: “Como a comida se torna energia e como o corpo aproveita esses nutrientes?”</li>
+              <li><strong>Encontro 3 — Corpo e medida:</strong> capítulos 5–7. TMB, necessidades do corpo e índice glicêmico. Evitar cálculos individuais e comparações de corpo.</li>
+              <li><strong>Encontro 4 — Macronutrientes:</strong> capítulos 8–11. Carboidratos, proteínas, vegetarianismo e gorduras.</li>
+              <li><strong>Encontro 5 — Micronutrientes:</strong> capítulos 12–13. Vitaminas e minerais, sem promessas de suplementos.</li>
+              <li><strong>Encontro 6 — Escolhas, corpo e mente:</strong> capítulos 14–23, selecionando pelo tempo disponível. Reforçar leitura crítica e acolhimento.</li>
+              <li><strong>Encontro 7 — Da cozinha ao rótulo:</strong> capítulos 24–29. Fechar com o passaporte e um plano de cuidado possível.</li>
+            </ol>
+          </details>
+        </section>
+
+        <section class="teacher-section" aria-labelledby="curadoriaTitle">
+          <p class="eyebrow">02 <span aria-hidden="true">•</span> Curadoria</p>
+          <h2 id="curadoriaTitle" class="teacher-heading">Cuidados com o conteúdo</h2>
+          <div class="callout">
+            <strong>O livro é o ponto de partida; não é um roteiro pronto.</strong> A aula aproxima os capítulos em 29 ideias-chave e faz ajustes de linguagem. Alguns trechos reproduzem discursos de “tentações”, “alimentos bons/ruins”, dietas e “força de vontade”. Eles podem ser lidos criticamente com a turma, não repetidos como regras.
+          </div>
+          <div class="teacher-two-col mt-4">
+            <article class="teacher-card">
+              <h3 class="teacher-card-title">Peso, corpo e comida</h3>
+              <ul class="teacher-list">
+                <li><strong>Não peça peso, medidas, cálculo de TMB, contagem de calorias, diários alimentares ou fotos de corpos.</strong></li>
+                <li><strong>Peso não é valor, caráter nem saúde isolada.</strong> Obesidade é multifatorial e deve ser tratada com acolhimento, sem julgamento.</li>
+                <li><strong>Evite discursos de culpa e “força de vontade”.</strong> Acesso, renda, tempo, cultura, sono, emoções e ambiente influenciam escolhas.</li>
+                <li><strong>Não prescreva dietas, jejuns, exercícios ou suplementos.</strong> Dúvidas individuais de saúde devem ser encaminhadas a profissionais.</li>
+              </ul>
+            </article>
+            <article class="teacher-card">
+              <h3 class="teacher-card-title">Temas sensíveis</h3>
+              <ul class="teacher-list">
+                <li><strong>Compulsão alimentar:</strong> não é brincadeira nem falta de vontade. Não faça diagnóstico; preserve a privacidade e encaminhe o sofrimento ao serviço de saúde e à equipe pedagógica.</li>
+                <li><strong>Vegetarianismo:</strong> apresente como escolha legítima, com planejamento e atenção, por exemplo, à vitamina B12; não trate como erro.</li>
+                <li><strong>Ultraprocessados:</strong> classifique o produto, não a pessoa. O consumo é atravessado por preço, praticidade e publicidade.</li>
+                <li><strong>Suplementos:</strong> não incentive o uso nem o associe a praticidade, “desempenho” ou aparência. O tema depende de avaliação individual.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="callout green mt-4"><strong>Se um estudante compartilhar sofrimento</strong> relacionado à comida, ao corpo, ao peso ou à imagem, acolha sem julgar, evite pedir detalhes e encaminhe à equipe pedagógica e ao serviço de saúde de referência. Não transforme a sala em espaço de diagnóstico.</div>
+          <p class="teacher-note mt-3"><strong>Podcasts:</strong> nesta versão há um podcast, o de abertura <em>A corda verde da boa saúde</em>, integrado ao capítulo 1. O restante do livro está sem áudio até que os arquivos sejam fornecidos. A transcrição do episódio está no próprio capítulo.</p>
+        </section>
+
+        <section class="teacher-section" aria-labelledby="accessTitle">
+          <p class="eyebrow">03 <span aria-hidden="true">•</span> Para todas as pessoas</p>
+          <h2 id="accessTitle" class="teacher-heading">Acessibilidade e inclusão</h2>
+          <div class="teacher-two-col">
+            <article class="teacher-card">
+              <h3 class="teacher-card-title">Já está incluído</h3>
+              <ul class="teacher-list">
+                <li>Navegação por teclado, foco visível, link de salto e headings em ordem.</li>
+                <li>Botões com nomes acessíveis; informação nunca depende apenas de cor.</li>
+                <li>Feedback escrito e anunciado por região <code>aria-live</code>.</li>
+                <li>Respeito à preferência do sistema por reduzir movimento.</li>
+                <li>Mapa, missões, passaporte e guia funcionam sem internet depois de baixados.</li>
+              </ul>
+            </article>
+            <article class="teacher-card bg-sky-soft">
+              <h3 class="teacher-card-title">Adaptações didáticas</h3>
+              <ul class="teacher-list">
+                <li><strong>Leitura em duplas:</strong> uma pessoa lê a ideia-chave, a outra explica antes de responder.</li>
+                <li><strong>Sem leitura autônoma:</strong> leia em voz alta; as ideias-chave são curtas.</li>
+                <li><strong>Baixa visão:</strong> aumente o zoom do navegador (Ctrl/Cmd +) e projete a tela.</li>
+                <li><strong>Altas habilidades:</strong> peça uma fonte confiável, uma contraposição ou uma pergunta que ficou em aberto.</li>
+                <li><strong>Mobilidade:</strong> todas as missões são de escolha por botão, sem arrastar nem cronômetro.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="teacher-section" aria-labelledby="keyTitle">
+          <p class="eyebrow">04 <span aria-hidden="true">•</span> Desafios</p>
+          <h2 id="keyTitle" class="teacher-heading">Respostas comentadas</h2>
+          <p class="teacher-note">Cada capítulo tem uma questão de três alternativas. As respostas estão no formato “capítulo — alternativa — por quê”. Use para orientar a conversa; mais importante que acertar é explicar o raciocínio.</p>
+          <div id="answerKey" class="answer-key"></div>
+        </section>
+
+        <section class="teacher-section" aria-labelledby="sourcesTitle">
+          <p class="eyebrow">05 <span aria-hidden="true">•</span> Rastreabilidade</p>
+          <h2 id="sourcesTitle" class="teacher-heading">Fontes e créditos</h2>
+          <div class="teacher-card">
+            <ul class="teacher-list">
+              <li><strong>Livro-base:</strong> FRIÇO, Thanguy; CORRÊA, Fabrício. <em>Tecnologia humana e projeto de vida: 6º ano — alimentação saudável</em>. Vila Velha: Editora Saúde Brasil, 2021. 75 páginas no PDF fornecido.</li>
+              <li><strong>Currículo:</strong> BRASIL. Ministério da Educação. <em>Base Nacional Comum Curricular</em>. Brasília: MEC, 2018. A proposta dialoga com as competências gerais 2, 5, 7, 8 e 10 e com as áreas de Ciências da Natureza, Língua Portuguesa e Matemática; não propõe códigos específicos de habilidades para cada capítulo.</li>
+              <li><strong>Curadoria de alimentação:</strong> BRASIL. Ministério da Saúde. <em>Guia Alimentar para a População Brasileira</em>. 2. ed. Brasília, 2014.</li>
+              <li><strong>Podcast:</strong> <em>A corda verde da boa saúde</em>, Audio Overview fornecido pelo responsável pela aula; o quadro de abertura indica “Audio Overview” e “Gemini Notebook”. Transcrição automática revisada.</li>
+              <li><strong>Capa do livro:</strong> reproduzida do PDF fornecido para a aula, com recorte das marcas de impressão. Os direitos autorais são dos autores e da Editora Saúde Brasil; o uso pedagógico deve observar a autorização aplicável.</li>
+            </ul>
+            <p class="mt-2 text-sm"><strong>Observação:</strong> esta é uma adaptação didática. O livro não é redistribuído no repositório, e o PDF original não foi modificado. Consulte <code>CREDITOS.md</code> e <code>LEIA-ME.md</code> no pacote para os detalhes.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="resetDialog" class="reset-dialog print-hide" aria-labelledby="resetTitle">
+    <div class="flex items-start gap-3">
+      <div class="seal-big shrink-0 !w-14 !h-14 !shadow-[3px_3px_0_var(--color-ink)]" aria-hidden="true"><svg class="w-7 h-7"><use href="#icon-reset"></use></svg></div>
+      <div>
+        <p class="eyebrow">Antes de recomeçar</p>
+        <h2 id="resetTitle" class="mt-1 text-3xl font-semibold leading-none">Apagar seu progresso?</h2>
+        <p class="mt-2 text-sm font-semibold leading-snug text-ink-2">Isso apaga os desafios respondidos e os capítulos concluídos neste dispositivo. Não dá para desfazer.</p>
+      </div>
+    </div>
+    <div class="mt-5 flex flex-wrap justify-end gap-2">
+      <button class="btn btn-secondary btn-small" id="cancelReset" type="button">Continuar de onde parei</button>
+      <button class="btn btn-primary btn-small" id="confirmReset" type="button">Sim, recomeçar</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div id="srStatus" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
