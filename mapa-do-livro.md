@@ -378,6 +378,8 @@ Suplementos podem ser indicados em situações específicas, mas não substituem
 
 ### 7. Índice glicêmico
 
+**Podcast:** “Índice glicêmico” (5 min 46 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 20–21  
 **Objetivos de aprendizagem:**
 
