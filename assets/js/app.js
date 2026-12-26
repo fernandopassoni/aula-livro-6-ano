@@ -2840,6 +2840,7 @@
     $('#mineraisPodcast').hidden = m.id !== 13;
     $('#dietasPodcast').hidden = m.id !== 14;
     $('#escolhasCertasPodcast').hidden = m.id !== 15;
+    $('#reeducacaoPodcast').hidden = m.id !== 16;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';

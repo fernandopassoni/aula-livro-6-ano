@@ -947,6 +947,8 @@ Essa pergunta pode gerar mudanças pequenas: uma fruta no café, mais cores no p
 
 ### 16. O que é reeducação alimentar?
 
+**Podcast:** “O que é reeducação alimentar?” (5 min 19 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 66–69  
 **Objetivos de aprendizagem:**
 
