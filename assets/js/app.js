@@ -2843,6 +2843,7 @@
     $('#reeducacaoPodcast').hidden = m.id !== 16;
     $('#obesidadePodcast').hidden = m.id !== 17;
     $('#suplementosPodcast').hidden = m.id !== 18;
+    $('#relacaoAlimentosPodcast').hidden = m.id !== 19;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';

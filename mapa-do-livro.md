@@ -1135,6 +1135,8 @@ Tomar suplemento sem orientação pode substituir a oportunidade de melhorar ref
 
 ### 19. A nossa relação com os alimentos
 
+**Podcast:** “A nossa relação com os alimentos” (5 min 17 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 74–75  
 **Objetivos de aprendizagem:**
 
