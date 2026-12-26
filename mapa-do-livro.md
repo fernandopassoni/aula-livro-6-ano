@@ -1197,6 +1197,8 @@ A relação com a comida é construída socialmente e pode ser atravessada por c
 
 ### 20. Alimentos ultraprocessados
 
+**Podcast:** “Alimentos ultraprocessados” (6 min 13 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 76–77  
 **Objetivos de aprendizagem:**
 
