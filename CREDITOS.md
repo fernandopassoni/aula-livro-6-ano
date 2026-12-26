@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 6 ANO — Aula integrada com todos os capítulos**.
-Versão 2.20, 26 de dezembro de 2026.
+Versão 2.21, 26 de dezembro de 2026.
 
 ### Livro-base
 
@@ -172,3 +172,9 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Origem:** arquivo `Estação 3 - Aula 2.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
 - **Uso:** integrado à missão 15 (capítulo “As escolhas certas na alimentação”), na Estação 3 — Escolhas, corpo e mente, com player de áudio nativo, capa, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-escolhas-certas.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
+### Versões dos podcasts em M4A
+
+- Os capítulos 1 a 13 foram fornecidos em vídeo MP4. Para o pacote M4A, a faixa de áudio foi extraída dos originais com `avconvert` (preset `PresetAppleM4A`), em AAC estéreo a 48 kHz e cerca de 96 kb/s. Os vídeos originais continuam publicados.
+- Os capítulos 14 e 15 foram fornecidos em M4A (AAC estéreo, 44,1 kHz, cerca de 128 kb/s).
+- O arquivo `Podcasts_Livro_6_ANO_m4a.zip` reúne os 15 arquivos de áudio e um índice. As transcrições permanecem nas seções de cada podcast.
