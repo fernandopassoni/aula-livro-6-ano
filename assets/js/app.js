@@ -2802,7 +2802,7 @@
   }
 
   function pausePodcast() {
-    $$('.podcast-video').forEach((v) => { try { v.pause(); } catch (_) {} });
+    $$('.podcast-video, .podcast-audio').forEach((v) => { try { v.pause(); } catch (_) {} });
   }
 
   function openMission(id, opts) {
@@ -2838,6 +2838,7 @@
     $('#lipidiosPodcast').hidden = m.id !== 11;
     $('#vitaminasPodcast').hidden = m.id !== 12;
     $('#mineraisPodcast').hidden = m.id !== 13;
+    $('#dietasPodcast').hidden = m.id !== 14;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';

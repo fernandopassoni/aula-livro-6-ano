@@ -822,6 +822,8 @@ Dietas, imagem corporal, emoções, publicidade e contexto: relações com a com
 
 ### 14. Dietas
 
+**Podcast:** “Dietas” (5 min 42 s), somente em áudio, com transcrição e nota de curadoria.
+
 **Páginas do livro:** 58–63  
 **Objetivos de aprendizagem:**
 

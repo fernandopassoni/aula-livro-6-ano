@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 6 ANO — Aula integrada com todos os capítulos**.
-Versão 2.18, 25 de dezembro de 2026.
+Versão 2.19, 26 de dezembro de 2026.
 
 ### Livro-base
 
@@ -153,4 +153,13 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 26 s; em português.
 - **Origem:** arquivo `Estação 2 - Aula 6 - Minerais.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
 - **Uso:** integrado à missão 13 (capítulo “Minerais”), na Estação 2 — Os nutrientes em cena, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-minerais.webp` é um quadro do próprio MP4.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
+### Podcast do capítulo 14
+
+- **Arquivo:** `assets/audio/dietas.m4a`.
+- **Título exibido:** “Dietas”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 5 min 42 s; em português.
+- **Origem:** arquivo `Estação 3 - Aula 1.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 14 (capítulo “Dietas”), primeiro capítulo da Estação 3 — Escolhas, corpo e mente, com player de áudio nativo, capa, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-dietas.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3, com o título do episódio e a frase de encerramento “Comer não precisa ser uma guerra”.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
