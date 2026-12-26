@@ -1,0 +1,30 @@
+Podcasts do Livro 6 ANO — versões somente em áudio (M4A)
+
+15 episódios em português. O índice abaixo traz capítulo, título, duração e nome do arquivo.
+
+Estação 1 — Energia e corpo
+Capítulo 1 — A corda verde da boa saúde — 3 min 19 s — a-corda-verde-da-boa-saude.m4a
+Capítulo 2 — Equilíbrio no prato, sem culpa — 5 min 33 s — equilibrio-no-prato-sem-culpa.m4a
+Capítulo 3 — Do pão ao sangue — A viagem da digestão — 5 min 53 s — do-pao-ao-sangue.m4a
+Capítulo 4 — Do ar e do alimento à energia — 5 min 34 s — do-ar-e-do-alimento-a-energia.m4a
+Capítulo 5 — O que a taxa metabólica basal mede — 5 min 53 s — o-que-a-taxa-metabolica-basal-mede.m4a
+Capítulo 6 — Do que nosso corpo precisa? — 5 min 27 s — do-que-nosso-corpo-precisa.m4a
+Capítulo 7 — Índice glicêmico — 5 min 46 s — indice-glicemico.m4a
+
+Estação 2 — Os nutrientes em cena
+Capítulo 8 — Carboidratos — 6 min 16 s — carboidratos.m4a
+Capítulo 9 — Proteínas — 5 min 47 s — proteinas.m4a
+Capítulo 10 — Vegetarianismo — 5 min 46 s — vegetarianismo.m4a
+Capítulo 11 — Lipídios ou gorduras — 5 min 48 s — lipidios-ou-gorduras.m4a
+Capítulo 12 — Vitaminas — 6 min 01 s — vitaminas.m4a
+Capítulo 13 — Minerais — 5 min 26 s — minerais.m4a
+
+Estação 3 — Escolhas, corpo e mente
+Capítulo 14 — Dietas — 5 min 42 s — dietas.m4a
+Capítulo 15 — As escolhas certas na alimentação — 5 min 37 s — escolhas-certas.m4a
+
+Notas técnicas:
+• Os capítulos 1 a 13 foram disponibilizados em vídeo MP4. As versões M4A trazem somente a faixa de áudio, extraída dos MP4 originais com avconvert (preset PresetAppleM4A), AAC estéreo, 48 kHz, 96 kb/s.
+• Os capítulos 14 e 15 foram disponibilizados originalmente em M4A (AAC estéreo, 44,1 kHz), sem vídeo.
+• Os vídeos MP4 originais continuam disponíveis no projeto. Essas versões M4A reúnem apenas o áudio para ouvir e compartilhar.
+• As transcrições estão na página de cada capítulo, na seção "Ler a transcrição do podcast".

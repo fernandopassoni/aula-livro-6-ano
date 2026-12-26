@@ -21,14 +21,14 @@ if (!link.test(html)) throw new Error('Folha de estilo não encontrada no HTML.'
 html = html.replace(link, `<style>\n${css}\n</style>`);
 
 // 2) Capa e pôster do podcast.
-for (const rel of ['img/capa-livro-6-ano.webp', 'img/podcast/capa-podcast.webp', 'img/podcast/capa-equilibrio.webp', 'img/podcast/capa-digestao.webp', 'img/podcast/capa-ar-energia.webp', 'img/podcast/capa-tmb.webp', 'img/podcast/capa-corpo-precisa.webp', 'img/podcast/capa-indice-glicemico.webp', 'img/podcast/capa-carboidratos.webp', 'img/podcast/capa-proteinas.webp', 'img/podcast/capa-vegetarianismo.webp', 'img/podcast/capa-lipidios.webp', 'img/podcast/capa-vitaminas.webp', 'img/podcast/capa-minerais.webp', 'img/podcast/capa-dietas.webp', 'img/podcast/capa-escolhas-certas.webp']) {
+for (const rel of ['img/capa-livro-6-ano.webp', 'img/podcast/capa-podcast-quadrada.webp', 'img/podcast/capa-equilibrio-quadrada.webp', 'img/podcast/capa-digestao-quadrada.webp', 'img/podcast/capa-ar-energia-quadrada.webp', 'img/podcast/capa-tmb-quadrada.webp', 'img/podcast/capa-corpo-precisa-quadrada.webp', 'img/podcast/capa-indice-glicemico-quadrada.webp', 'img/podcast/capa-carboidratos-quadrada.webp', 'img/podcast/capa-proteinas-quadrada.webp', 'img/podcast/capa-vegetarianismo-quadrada.webp', 'img/podcast/capa-lipidios-quadrada.webp', 'img/podcast/capa-vitaminas-quadrada.webp', 'img/podcast/capa-minerais-quadrada.webp', 'img/podcast/capa-dietas.webp', 'img/podcast/capa-escolhas-certas.webp']) {
   const uri = dataUri(path.join(root, 'assets', rel), 'image/webp');
   if (!html.includes(`assets/${rel}`)) throw new Error('Imagem não encontrada no HTML: ' + rel);
   html = html.split(`assets/${rel}`).join(uri);
 }
 
-// 3) Podcasts: treze episódios em vídeo e dois episódios somente em áudio.
-const audioFiles = ['assets/audio/a-corda-verde-da-boa-saude.mp4', 'assets/audio/equilibrio-no-prato-sem-culpa.mp4', 'assets/audio/do-pao-ao-sangue.mp4', 'assets/audio/do-ar-e-do-alimento-a-energia.mp4', 'assets/audio/o-que-a-taxa-metabolica-basal-mede.mp4', 'assets/audio/do-que-nosso-corpo-precisa.mp4', 'assets/audio/indice-glicemico.mp4', 'assets/audio/carboidratos.mp4', 'assets/audio/proteinas.mp4', 'assets/audio/vegetarianismo.mp4', 'assets/audio/lipidios-ou-gorduras.mp4', 'assets/audio/vitaminas.mp4', 'assets/audio/minerais.mp4', 'assets/audio/dietas.m4a', 'assets/audio/escolhas-certas.m4a'];
+// 3) Podcasts: quinze episódios em áudio (M4A); os MP4 originais ficam na pasta de assets.
+const audioFiles = ['assets/audio/a-corda-verde-da-boa-saude.m4a', 'assets/audio/equilibrio-no-prato-sem-culpa.m4a', 'assets/audio/do-pao-ao-sangue.m4a', 'assets/audio/do-ar-e-do-alimento-a-energia.m4a', 'assets/audio/o-que-a-taxa-metabolica-basal-mede.m4a', 'assets/audio/do-que-nosso-corpo-precisa.m4a', 'assets/audio/indice-glicemico.m4a', 'assets/audio/carboidratos.m4a', 'assets/audio/proteinas.m4a', 'assets/audio/vegetarianismo.m4a', 'assets/audio/lipidios-ou-gorduras.m4a', 'assets/audio/vitaminas.m4a', 'assets/audio/minerais.m4a', 'assets/audio/dietas.m4a', 'assets/audio/escolhas-certas.m4a'];
 html = html.replace(/<a href="assets\/audio\/[^"]+">Baixe o arquivo MP4<\/a>/g, '<span>Use a versão em pasta para baixar o arquivo MP4.</span>');
 html = html.replace(/<a href="assets\/audio\/[^"]+">Baixe o arquivo de áudio \(M4A\)<\/a>/g, '<span>Use a versão em pasta para baixar o arquivo de áudio.</span>');
 for (const audioFile of audioFiles) {

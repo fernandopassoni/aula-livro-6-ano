@@ -747,7 +747,7 @@
 
   /* Capa e player para o podcast somente em áudio */
   .podcast-audio-box { display: grid; justify-items: center; gap: .7rem; margin-top: .7rem; padding: .7rem; border: 2px solid var(--color-ink); border-radius: 1rem; background: #071423; }
-  .podcast-audio-cover { display: block; width: min(100%, 16rem); height: auto; border-radius: .72rem; }
+  .podcast-audio-cover { display: block; width: min(100%, 16rem); height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; border-radius: .72rem; }
   .podcast-audio { display: block; width: 100%; max-width: 100%; min-width: 0; accent-color: var(--color-sun); }
   @media (min-width: 640px) {
     .podcast-audio-box { grid-template-columns: minmax(9rem, 12rem) minmax(0, 1fr); align-items: center; justify-items: stretch; gap: 1rem; padding: .8rem; }

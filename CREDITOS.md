@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 6 ANO — Aula integrada com todos os capítulos**.
-Versão 2.21, 26 de dezembro de 2026.
+Versão 2.22, 26 de dezembro de 2026.
 
 ### Livro-base
 
@@ -22,7 +22,7 @@ As leituras ampliadas, objetivos, glossários, perguntas, planos de cuidado e ad
 - **Título exibido:** “A corda verde da boa saúde”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 3 min 19 s; em português.
 - **Origem:** áudio fornecido pelo responsável pela aula (`1-A_corda_verde_da_boa_saúde.mp4`). O quadro de abertura indica “Audio Overview” e “Gemini Notebook”; os metadados não declaram autoria individual. Os direitos permanecem de seus titulares e não há licença aberta declarada.
-- **Uso:** integrado à missão 1, com player nativo e transcrição em HTML. A capa `assets/img/podcast/capa-podcast.webp` é o primeiro quadro do MP4.
+- **Uso:** integrado à missão 1, com player de áudio nativo e transcrição em HTML. A capa `assets/img/podcast/capa-podcast-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** gerada localmente com Whisper e revisada para pontuação e palavras. O áudio descreve e interpreta a ilustração de abertura e fala em “lanches pesados” e “alimentos frescos”; a nota de curadoria problematiza a divisão moral entre alimentos.
 
 ### Tipografia e tecnologia
@@ -51,7 +51,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Equilíbrio no prato, sem culpa”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 33 s; em português.
 - **Origem:** arquivo `Equilíbrio_no_prato,_sem_culpa.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 2 (capítulo “Alimentar-se de forma equilibrada”), na Estação 1 — Energia e corpo, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-equilibrio.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 2 (capítulo “Alimentar-se de forma equilibrada”), na Estação 1 — Energia e corpo, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-equilibrio-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação e nomes próprios.
 
 
@@ -61,7 +61,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Do pão ao sangue — A viagem da digestão”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 53 s; em português.
 - **Origem:** arquivo `Do_Pão_ao_Sangue__A_Viagem_da_Digestão.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 3 (capítulo “Transformando os alimentos em energia”), na Estação 1 — Energia e corpo, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-digestao.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 3 (capítulo “Transformando os alimentos em energia”), na Estação 1 — Energia e corpo, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-digestao-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 
@@ -71,7 +71,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Do ar e do alimento à energia”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 34 s; em português.
 - **Origem:** arquivo `Do_Ar_e_do_Alimento_à_Energia.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 4 (capítulo “A energia da vida”), na Estação 1 — Energia e corpo, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-ar-energia.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 4 (capítulo “A energia da vida”), na Estação 1 — Energia e corpo, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-ar-energia-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 ### Podcast do capítulo 5
@@ -80,7 +80,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “O que a taxa metabólica basal mede”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 53 s; em português.
 - **Origem:** arquivo `O_que_a_taxa_metabólica_basal_mede.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 5 (capítulo “Taxa metabólica basal”), na Estação 1 — Energia e corpo, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-tmb.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 5 (capítulo “Taxa metabólica basal”), na Estação 1 — Energia e corpo, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-tmb-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 ### Podcast do capítulo 6
@@ -89,7 +89,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Do que nosso corpo precisa?”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 27 s; em português.
 - **Origem:** arquivo `Aula06-Do que nosso corpo precisa?.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 6 (capítulo “Do que nosso corpo precisa?”), na Estação 1 — Energia e corpo, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-corpo-precisa.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 6 (capítulo “Do que nosso corpo precisa?”), na Estação 1 — Energia e corpo, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-corpo-precisa-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 ### Podcast do capítulo 7
@@ -98,7 +98,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Índice glicêmico”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 46 s; em português.
 - **Origem:** arquivo `Aula07-Indice glicemico.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 7 (capítulo “Índice glicêmico”), na Estação 1 — Energia e corpo, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-indice-glicemico.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 7 (capítulo “Índice glicêmico”), na Estação 1 — Energia e corpo, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-indice-glicemico-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 ### Podcast do capítulo 8
@@ -107,7 +107,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Carboidratos”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 6 min 16 s; em português.
 - **Origem:** arquivo `Estação 2 - aula 01.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 8 (capítulo “Carboidratos”), primeiro capítulo da Estação 2 — Os nutrientes em cena, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-carboidratos.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 8 (capítulo “Carboidratos”), primeiro capítulo da Estação 2 — Os nutrientes em cena, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-carboidratos-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 ### Podcast do capítulo 9
@@ -116,7 +116,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Proteínas”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 47 s; em português.
 - **Origem:** arquivo `Estação 2 - Aula 2 - Proteinas.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 9 (capítulo “Proteínas”), na Estação 2 — Os nutrientes em cena, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-proteinas.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 9 (capítulo “Proteínas”), na Estação 2 — Os nutrientes em cena, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-proteinas-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 ### Podcast do capítulo 10
@@ -125,7 +125,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Vegetarianismo”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 46 s; em português.
 - **Origem:** arquivo `Estação 2 - Aula 3 - Vegetarianismo.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 10 (capítulo “Vegetarianismo”), na Estação 2 — Os nutrientes em cena, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-vegetarianismo.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 10 (capítulo “Vegetarianismo”), na Estação 2 — Os nutrientes em cena, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-vegetarianismo-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 ### Podcast do capítulo 11
@@ -134,7 +134,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Lipídios ou gorduras”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 48 s; em português.
 - **Origem:** arquivo `Estação 2 - Aula 4 - Lipídios ou gorduras.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 11 (capítulo “Lipídios ou gorduras”), na Estação 2 — Os nutrientes em cena, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-lipidios.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 11 (capítulo “Lipídios ou gorduras”), na Estação 2 — Os nutrientes em cena, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-lipidios-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 ### Podcast do capítulo 12
@@ -143,7 +143,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Vitaminas”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 6 min 01 s; em português.
 - **Origem:** arquivo `Estação 2 - Aula 5 - Vitaminas .mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 12 (capítulo “Vitaminas”), na Estação 2 — Os nutrientes em cena, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-vitaminas.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 12 (capítulo “Vitaminas”), na Estação 2 — Os nutrientes em cena, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-vitaminas-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 ### Podcast do capítulo 13
@@ -152,7 +152,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Título exibido:** “Minerais”.
 - **Formato e duração:** MP4 com vídeo H.264 (720×1280) e áudio AAC; 5 min 26 s; em português.
 - **Origem:** arquivo `Estação 2 - Aula 6 - Minerais.mp4`, fornecido pelo responsável pela aula. O vídeo exibe a marca “Gemini Notebook” no rodapé; não há autoria individual declarada nos metadados nem licença aberta declarada.
-- **Uso:** integrado à missão 13 (capítulo “Minerais”), na Estação 2 — Os nutrientes em cena, com player nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-minerais.webp` é um quadro do próprio MP4.
+- **Uso:** integrado à missão 13 (capítulo “Minerais”), na Estação 2 — Os nutrientes em cena, com player de áudio nativo, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-minerais-quadrada.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
 ### Podcast do capítulo 14
@@ -178,3 +178,7 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - Os capítulos 1 a 13 foram fornecidos em vídeo MP4. Para o pacote M4A, a faixa de áudio foi extraída dos originais com `avconvert` (preset `PresetAppleM4A`), em AAC estéreo a 48 kHz e cerca de 96 kb/s. Os vídeos originais continuam publicados.
 - Os capítulos 14 e 15 foram fornecidos em M4A (AAC estéreo, 44,1 kHz, cerca de 128 kb/s).
 - O arquivo `Podcasts_Livro_6_ANO_m4a.zip` reúne os 15 arquivos de áudio e um índice. As transcrições permanecem nas seções de cada podcast.
+
+### Atualização visual dos podcasts (versão 2.22)
+
+Os treze episódios das Estações 1 e 2 passaram a usar o mesmo bloco de player de áudio dos capítulos 14 e 15. As capas `assets/img/podcast/capa-*-quadrada.webp` são composições próprias da aula, inspiradas na identidade visual da Estação 3. Os pôsteres originais extraídos dos vídeos permanecem em `assets/img/podcast/` sem o sufixo `-quadrada`. Os vídeos MP4 originais continuam em `assets/audio/`; os 15 players usam as versões M4A.
