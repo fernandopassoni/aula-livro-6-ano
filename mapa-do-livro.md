@@ -885,6 +885,8 @@ Desconfie de promessas guarnecidas por antes e depois, chás milagrosos, “deto
 
 ### 15. As escolhas certas na alimentação
 
+**Podcast:** “As escolhas certas na alimentação” (5 min 37 s), somente em áudio, com transcrição e nota de curadoria.
+
 **Páginas do livro:** 64–65  
 **Objetivos de aprendizagem:**
 
