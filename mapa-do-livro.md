@@ -1009,6 +1009,8 @@ Se a comida, o peso ou a imagem do corpo ocupam muito espaço e causam sofriment
 
 ### 17. O enfrentamento da obesidade
 
+**Podcast:** “O enfrentamento da obesidade” (5 min 43 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 70–71  
 **Objetivos de aprendizagem:**
 
