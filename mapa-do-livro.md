@@ -1072,6 +1072,8 @@ Cuidar de uma pessoa com obesidade inclui escutar, respeitar e oferecer acesso a
 
 ### 18. Uso de suplementos alimentares na adolescência
 
+**Podcast:** “Uso de suplementos alimentares na adolescência” (5 min 44 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 72–73  
 **Objetivos de aprendizagem:**
 
