@@ -1577,6 +1577,8 @@ Cozinhar também permite viver a alimentação de outra forma: escolher alimento
 
 ### 26. Qual a forma de preparo mais saudável?
 
+**Podcast:** “Qual a forma de preparo mais saudável?” (5 min 35 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 92–93  
 **Objetivos de aprendizagem:**
 
