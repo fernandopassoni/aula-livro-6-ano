@@ -1640,6 +1640,8 @@ Cuidado com o excesso de calor: óleo que começa a produzir fumaça prolongada 
 
 ### 27. Motivos para você ir à feira
 
+**Podcast:** “Motivos para você ir à feira” (5 min 14 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 94–95  
 **Objetivos de aprendizagem:**
 
