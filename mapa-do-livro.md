@@ -1703,6 +1703,8 @@ Se ir à feira ainda não é possível, mercados, hortas, diretamente de produto
 
 ### 28. Lista de compras
 
+**Podcast:** “Lista de compras” (5 min 50 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 96–97  
 **Objetivos de aprendizagem:**
 
