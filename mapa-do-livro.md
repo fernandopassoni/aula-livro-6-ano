@@ -1260,6 +1260,8 @@ A resposta não é declarar guerra a pessoas nem fazer demonstrações de pureza
 
 ### 21. O que é compulsão alimentar?
 
+**Podcast:** “O que é compulsão alimentar?” (6 min 11 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 78–81  
 **Objetivos de aprendizagem:**
 

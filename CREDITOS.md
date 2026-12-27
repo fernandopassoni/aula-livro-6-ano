@@ -3,7 +3,7 @@
 ## Aula-mãe
 
 **Expedição Bem-Estar — Livro 6 ANO — Aula integrada com todos os capítulos**.
-Versão 2.27, 26 de dezembro de 2026.
+Versão 2.28, 26 de dezembro de 2026.
 
 ### Livro-base
 
@@ -218,12 +218,21 @@ Os códigos e descrições de habilidades e competências foram transcritos ou r
 - **Uso:** integrado à missão 20 (capítulo “Alimentos ultraprocessados”), na Estação 3 — Escolhas, corpo e mente, com player de áudio nativo, capa, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-ultraprocessados.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
 - **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
 
+### Podcast do capítulo 21
+
+- **Arquivo:** `assets/audio/compulsao-alimentar.m4a`.
+- **Título exibido:** “O que é compulsão alimentar?”.
+- **Formato e duração:** M4A (MPEG-4 Audio, AAC, estéreo, 44,1 kHz, ~128 kb/s), sem vídeo; 6 min 11 s; em português.
+- **Origem:** arquivo `Estação 3 - Aula 8.m4a`, fornecido pelo responsável pela aula. Não há autoria individual declarada nos metadados nem licença aberta declarada.
+- **Uso:** integrado à missão 21 (capítulo “O que é compulsão alimentar?”), na Estação 3 — Escolhas, corpo e mente, com player de áudio nativo, capa, transcrição e nota de curadoria. A capa `assets/img/podcast/capa-compulsao-alimentar.webp` é uma composição própria da aula, inspirada na identidade visual da Estação 3.
+- **Transcrição:** transcrita localmente com Whisper e revisada para pontuação, nomes próprios e concordância.
+
 ### Versões dos podcasts em M4A
 
 - Os capítulos 1 a 13 foram fornecidos em vídeo MP4. Para o pacote M4A, a faixa de áudio foi extraída dos originais com `avconvert` (preset `PresetAppleM4A`), em AAC estéreo a 48 kHz e cerca de 96 kb/s. Os vídeos originais continuam publicados.
-- Os capítulos 14 a 20 foram fornecidos em M4A (AAC estéreo, 44,1 kHz, cerca de 128 kb/s).
-- O arquivo `Podcasts_Livro_6_ANO_m4a.zip` reúne os 20 arquivos de áudio e um índice. As transcrições permanecem nas seções de cada podcast.
+- Os capítulos 14 a 21 foram fornecidos em M4A (AAC estéreo, 44,1 kHz, cerca de 128 kb/s).
+- O arquivo `Podcasts_Livro_6_ANO_m4a.zip` reúne os 21 arquivos de áudio e um índice. As transcrições permanecem nas seções de cada podcast.
 
 ### Atualização visual dos podcasts (versão 2.22)
 
-Os treze episódios das Estações 1 e 2 passaram a usar o mesmo bloco de player de áudio dos capítulos 14 e 15. As capas `assets/img/podcast/capa-*-quadrada.webp` são composições próprias da aula, inspiradas na identidade visual da Estação 3. Os pôsteres originais extraídos dos vídeos permanecem em `assets/img/podcast/` sem o sufixo `-quadrada`. Os vídeos MP4 originais continuam em `assets/audio/`; os 20 players usam as versões M4A.
+Os treze episódios das Estações 1 e 2 passaram a usar o mesmo bloco de player de áudio dos capítulos 14 e 15. As capas `assets/img/podcast/capa-*-quadrada.webp` são composições próprias da aula, inspiradas na identidade visual da Estação 3. Os pôsteres originais extraídos dos vídeos permanecem em `assets/img/podcast/` sem o sufixo `-quadrada`. Os vídeos MP4 originais continuam em `assets/audio/`; os 21 players usam as versões M4A.
