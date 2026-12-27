@@ -2847,6 +2847,7 @@
     $('#ultraprocessadosPodcast').hidden = m.id !== 20;
     $('#compulsaoPodcast').hidden = m.id !== 21;
     $('#cerebroPodcast').hidden = m.id !== 22;
+    $('#hidratacaoPodcast').hidden = m.id !== 23;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';

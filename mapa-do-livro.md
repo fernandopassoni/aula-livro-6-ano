@@ -1385,6 +1385,8 @@ O cérebro também aprende por comparação e recompensa: se comer é sempre um 
 
 ### 23. Hidratação é saúde!
 
+**Podcast:** “Hidratação é saúde!” (5 min 29 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 86–87  
 **Objetivos de aprendizagem:**
 
