@@ -1766,6 +1766,8 @@ Para melhorar o processo, tente: olhar antes de comprar, escolher a demanda real
 
 ### 29. Como ler o rótulo dos alimentos?
 
+**Podcast:** “Como ler o rótulo dos alimentos?” (5 min 14 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 98–101  
 **Objetivos de aprendizagem:**
 

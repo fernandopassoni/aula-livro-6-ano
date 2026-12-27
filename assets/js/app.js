@@ -2853,6 +2853,7 @@
     $('#formaPreparoPodcast').hidden = m.id !== 26;
     $('#feiraPodcast').hidden = m.id !== 27;
     $('#listaComprasPodcast').hidden = m.id !== 28;
+    $('#rotuloPodcast').hidden = m.id !== 29;
     pausePodcast();
     $('#prevMission').disabled = m.id === 1;
     $('#nextMission').textContent = m.id === TOTAL ? 'Ver passaporte →' : 'Próximo capítulo →';
