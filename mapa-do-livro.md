@@ -1322,6 +1322,8 @@ Na escola, evite desafios de comer, perguntas como “você comeu tudo isso?” 
 
 ### 22. Como o seu cérebro se relaciona com a alimentação?
 
+**Podcast:** “Como o seu cérebro se relaciona com a alimentação?” (5 min 40 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 82–85  
 **Objetivos de aprendizagem:**
 
