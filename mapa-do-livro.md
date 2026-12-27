@@ -1452,6 +1452,8 @@ Refeição, culinária, feira, lista de compras e leitura de rótulos no dia a d
 
 ### 24. Momento da refeição
 
+**Podcast:** “Momento da refeição” (5 min 29 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 88–89  
 **Objetivos de aprendizagem:**
 
