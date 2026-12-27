@@ -1514,6 +1514,8 @@ A mesa é lugar de histórias, afetos e disputas também. Quem cozinha pode ter 
 
 ### 25. Desenvolver habilidades culinárias na adolescência
 
+**Podcast:** “Desenvolver habilidades culinárias na adolescência” (5 min 41 s), com transcrição e nota de curadoria.
+
 **Páginas do livro:** 90–91  
 **Objetivos de aprendizagem:**
 
