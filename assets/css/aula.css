@@ -12,3 +12,5 @@
 @media (min-width:600px) and (max-width:1023px){
   .brand-portal > span.min-w-0{display:none !important}
 }
+
+#progressChip[hidden]{display:none !important}
