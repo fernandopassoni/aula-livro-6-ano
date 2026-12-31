@@ -27,6 +27,13 @@ for (const rel of ['img/capa-livro-6-ano.webp', 'img/podcast/capa-podcast-quadra
   html = html.split(`assets/${rel}`).join(uri);
 }
 
+// 2b) A marca Escola Saudável no cabeçalho.
+for (const relLogo of ['img/logo-escola-saudavel.png', 'img/marca-escola-saudavel.png']) {
+  const logoUri = dataUri(path.join(root, 'assets', relLogo), 'image/png');
+  if (!html.includes(`assets/${relLogo}`)) throw new Error('Logo não encontrada no HTML: ' + relLogo);
+  html = html.split(`assets/${relLogo}`).join(logoUri);
+}
+
 // 3) Podcasts: quinze episódios em áudio (M4A); os MP4 originais ficam na pasta de assets.
 const audioFiles = ['assets/audio/a-corda-verde-da-boa-saude.m4a', 'assets/audio/equilibrio-no-prato-sem-culpa.m4a', 'assets/audio/do-pao-ao-sangue.m4a', 'assets/audio/do-ar-e-do-alimento-a-energia.m4a', 'assets/audio/o-que-a-taxa-metabolica-basal-mede.m4a', 'assets/audio/do-que-nosso-corpo-precisa.m4a', 'assets/audio/indice-glicemico.m4a', 'assets/audio/carboidratos.m4a', 'assets/audio/proteinas.m4a', 'assets/audio/vegetarianismo.m4a', 'assets/audio/lipidios-ou-gorduras.m4a', 'assets/audio/vitaminas.m4a', 'assets/audio/minerais.m4a', 'assets/audio/dietas.m4a', 'assets/audio/escolhas-certas.m4a', 'assets/audio/reeducacao-alimentar.m4a', 'assets/audio/obesidade.m4a', 'assets/audio/suplementos.m4a', 'assets/audio/relacao-alimentos.m4a', 'assets/audio/ultraprocessados.m4a', 'assets/audio/compulsao-alimentar.m4a', 'assets/audio/cerebro-alimentacao.m4a', 'assets/audio/hidratacao.m4a', 'assets/audio/momento-refeicao.m4a', 'assets/audio/habilidades-culinarias.m4a', 'assets/audio/forma-preparo.m4a', 'assets/audio/motivos-feira.m4a', 'assets/audio/lista-compras.m4a', 'assets/audio/rotulo-alimentos.m4a'];
 html = html.replace(/<a href="assets\/audio\/[^"]+">Baixe o arquivo MP4<\/a>/g, '<span>Use a versão em pasta para baixar o arquivo MP4.</span>');

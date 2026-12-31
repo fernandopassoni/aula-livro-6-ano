@@ -2932,7 +2932,6 @@
   }
 
   function initEvents() {
-    $('#brandHome').addEventListener('click', () => { switchView('student'); showMap(); });
     $('#headerMapBtn').addEventListener('click', () => { switchView('student'); showMap(); });
     $('#tab-student').addEventListener('click', () => switchView('student'));
     $('#tab-teacher').addEventListener('click', () => switchView('teacher'));
@@ -2985,4 +2984,12 @@
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
+})();
+
+// No pacote offline (6-ano/index.html etc.), a marca volta ao portal local.
+(function () {
+  if (location.protocol !== 'file:' || !/\/[6789]-ano\/index\.html$/i.test(location.pathname)) return;
+  document.querySelectorAll('a[data-escola-saudavel]').forEach((link) => {
+    link.href = '../index.html#topo';
+  });
 })();
